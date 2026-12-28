@@ -1,0 +1,29 @@
+YKS ÇALIŞMA TAKİP - GÜNCELLEME NOTU
+Geliştiren: Hasan TÜRER
+
+GÜNCELLEMEK İÇİN
+Yalnızca index.html değişir. GitHub'da yks-takip deposunu aç, Add file, Upload files,
+yeni index.html'i seç, Commit changes. Birkaç dakika sonra yeni hâli yayına girer.
+Öğrenci programı kapatıp internet varken yeniden açınca yeni sürümü görür.
+
+YENİ index.html HAZIRLARKEN UYULACAK KURALLAR
+1. Her zaman son index.html üzerinden çalış, yalnızca istenen değişikliği yap.
+2. Dosyanın başındaki "YAPAY ZEKAYA NOT" yorumunu silme.
+3. Yanında "PWA - SİLME" yazan satırları olduğu gibi bırak.
+4. Depolama anahtarı "yks-calisma-takip" ve veri biçimi (bicim: 1) değişmesin.
+   Değişirse öğrencilerin kayıtları görünmez olur. Biçim değişmesi şartsa eski
+   kayıtları ve yedekleri yeni biçime çeviren kod ekle (tasi fonksiyonu).
+5. Yedek al, Yedekten yükle, PDF rapor, Öğretmene gönder ve
+   "Developed by Hasan TÜRER" yazısı çalışır durumda kalsın.
+6. Programda görünen sürüm numarasını bir artır (SURUM).
+7. Dış kaynak (CDN, web yazı tipi, uzaktaki resim) ekleme, internetsiz çalışmaz.
+8. Dosyanın adı tam olarak index.html olsun, hepsi küçük harf.
+
+DOKUNULMAYACAK DOSYALAR
+manifest.webmanifest, sw.js, simge-192.png, simge-512.png, simge-maskable-192.png,
+simge-maskable-512.png, apple-touch-icon.png
+Bunların adını değiştirme, silme, yeniden üretme.
+
+DİKKAT
+Depo adı ve site adresi (https://hsntrr.github.io/yks-takip/) değişmesin.
+Adres değişirse öğrencilerin kayıtları yeni adreste görünmez, yedekten yüklemeleri gerekir.
