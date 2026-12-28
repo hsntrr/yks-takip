@@ -95,9 +95,10 @@ main{padding:0 14px;position:relative}
 #alt nav em{font-style:normal;font-size:24px;display:block;line-height:1.25}
 #alt nav [aria-current=page]{background:var(--mavi);color:#fff;box-shadow:0 4px 0 var(--mavi2)}
 /* seçiciler */
-.sek{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(min-content,1fr);background:var(--acik);border-radius:18px;padding:5px;gap:3px}
-.sek button{min-height:46px;white-space:nowrap;border-radius:14px;font-weight:700;font-size:15px;color:var(--mavi2);padding:4px 2px}
-.sek [aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 4px 0 #BCCBFA}
+.sek{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(min-content,1fr);gap:7px;padding-bottom:6px}
+.sek button{min-height:48px;white-space:nowrap;border-radius:15px;font-weight:700;font-size:15px;color:var(--mavi2);padding:4px 2px;background:#fff;border:2.5px solid #BCCBFA;box-shadow:0 5px 0 #BCCBFA;transition:transform .07s,box-shadow .07s}
+.sek button:active{transform:translateY(4px);box-shadow:0 1px 0 #BCCBFA}
+.sek [aria-pressed=true]{background:var(--mor);color:#fff;border-color:var(--mor2);box-shadow:inset 0 4px 0 var(--mor2);transform:translateY(4px)}
 .sek+.sek{margin-top:10px}
 .donem{display:flex;align-items:center;gap:8px;margin:12px 0}.donem b{flex:1;text-align:center;font-family:Pop;font-size:16px}
 /* rapor */
@@ -164,12 +165,19 @@ input:focus,select:focus,textarea:focus{outline:0!important;border-color:var(--m
 .hata{color:#B02413;font-weight:700;font-size:15px;margin-top:10px}.bilgi{font-size:15px;color:var(--soluk);margin:0 2px 12px}.sil{color:#B02413;font-weight:700;min-height:44px;padding:8px}
 .onay{display:flex;align-items:center;gap:12px;min-height:52px;width:100%;text-align:left;font-family:Pop;font-size:16px}.onay i{width:32px;height:32px;border-radius:11px;border:3px solid #BCCBFA;flex:none;display:grid;place-items:center;color:transparent}.onay[aria-checked=true] i{background:var(--yesil);border-color:var(--yesil);color:#fff}
 .takvim{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}.takvim span{text-align:center;font-size:13px;font-weight:700;color:var(--soluk)}
-.takvim button{aspect-ratio:1;border-radius:14px;font-family:Pop;font-size:15.5px;background:#F1F4FF}.takvim button:disabled{opacity:.35}.takvim .y1{background:#CFE0FF}.takvim .y2{background:#8FB0FF}.takvim .y3{background:var(--mavi);color:#fff}.takvim .sec{box-shadow:0 0 0 3.5px var(--gunes)}
+.takvim button{aspect-ratio:1;border-radius:14px;font-family:Pop;font-size:15.5px;background:#F1F4FF}.takvim button:disabled{opacity:.35}.takvim .y1{background:#BFEBD5;color:#06482F}.takvim .y2{background:#5CC79A;color:#06331F}.takvim .y3{background:var(--yesil);color:#fff}.takvim .sec{box-shadow:0 0 0 3.5px var(--gunes)}
 .kutla{text-align:center;padding:10px 6px}.kutla em{font-style:normal;font-size:86px;line-height:1.15;display:block;animation:zip .6s cubic-bezier(.2,1.6,.4,1)}@keyframes zip{from{transform:scale(.2) rotate(-25deg)}}.kutla h2{font-size:26px;margin-bottom:6px}
 #tost{position:fixed;left:14px;right:14px;bottom:calc(136px + var(--alt));z-index:40;display:flex;justify-content:center;pointer-events:none}
 #tost div{pointer-events:auto;background:var(--ink);color:#fff;font-weight:700;border-radius:18px;padding:12px 16px;max-width:460px;display:flex;gap:12px;align-items:center;animation:cik .2s}#tost button{color:var(--gunes);font-weight:700;min-height:40px;padding:4px 8px;flex:none}
 #konf{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}#konf i{position:absolute;top:-20px;width:11px;height:16px;border-radius:3px;animation:dus 1.9s linear forwards}@keyframes dus{to{transform:translate(var(--x),105vh) rotate(720deg)}}
 @media(max-width:350px){.tbas,.tsat{grid-template-columns:minmax(0,1fr) 66px 66px;gap:6px}.dnm .tbas,.dnm .tsat{grid-template-columns:minmax(0,1fr) 50px 50px 40px;gap:5px}.dnm .tbas{font-size:13px;padding-inline:6px}.dnm .nt{font-size:14px}.dnm .tad em{display:none}.tad{font-size:14px;gap:6px}.tad em{font-size:19px}.dersler{grid-template-columns:repeat(2,minmax(0,1fr))}.dort{grid-template-columns:1fr 1fr}.sek button{font-size:14px}.dug{font-size:15px;padding-inline:8px}.toplam b{font-size:18px}.toplam b.uzun{font-size:14.5px}}
+.takac{font-size:14px;color:var(--soluk);margin-top:12px;display:flex;gap:8px;align-items:center;justify-content:center}.takac i{flex:none;width:18px;height:18px;border-radius:6px;background:#5CC79A}
+.sur .tbas,.sur .tsat{grid-template-columns:minmax(0,1fr) 68px 52px 60px;gap:6px}.sur .tbas{align-items:end;font-size:13.5px;line-height:1.2}.sur .cift{grid-column:span 2}.sur .cift small{display:grid;grid-template-columns:52px 60px;gap:6px;font:400 12.5px/1.2 DM,sans-serif;margin-top:2px}.sur .cift u{text-decoration:none}
+.liste .kim{display:flex;flex-wrap:wrap;gap:4px 9px;align-items:center;margin-top:3px}.kad{font-family:Pop;font-size:21px;line-height:1.2;color:var(--mor2);overflow-wrap:anywhere}.ksn{font-family:Pop;font-size:16px;line-height:1.2;background:var(--gunes);color:var(--ink);border-radius:10px;padding:4px 11px}
+#oAd,#oSn{font-family:Pop;font-size:20px;color:var(--mor2)}
+.dinleyor{margin:-4px 0 12px;color:var(--mercan2);font-weight:700}#devam{display:block;margin-top:6px}
+.ntsat{background:#FFFBEB;border:2.5px solid #F2D680;border-radius:18px;padding:12px 14px;margin-bottom:12px}.ntsat p{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px}.ntsat .kis{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}.nb{font-size:13.5px;font-weight:700;color:#7A5600}.nd{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}.nay{margin:16px 2px 10px}
+@media(max-width:350px){.sur .tbas,.sur .tsat{grid-template-columns:minmax(0,1fr) 54px 42px 48px;gap:5px}.sur .tbas{font-size:12px;padding-inline:6px}.sur .cift small{grid-template-columns:42px 48px;gap:5px;font-size:11.5px}.sur .tsat input{font-size:17px;padding:0}.sur .tad em{display:none}.kad{font-size:19px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 </style>
@@ -339,7 +347,7 @@ for(const d of DERSLER) for(const [,liste] of d.konu) for(const ad of liste){
 KONU_ANAHTAR.sort((a,b)=>b.k.length-a.k.length);
 function konuBul(metin,dersId){ const m=" "+metin; const r=KONU_ANAHTAR.find(x=>(!dersId||x.d===dersId)&&m.includes(" "+x.k)); return r||null; }
 
-function cumleyiAnla(metin,sonSinav={},BUGUN=bugun()){
+function cumleyiAnla(metin,sonSinav={},BUGUN=bugun(),SECILI=BUGUN){
   const uyari=[]; let s=" "+metin.toLocaleLowerCase("tr").replace(/[’`´‘]/g,"'")+" ";
   // sayısal tarihler
   s=s.replace(/(^|\s)(\d{1,2})[./](\d{1,2})[./](\d{4})(?=\s|,|$)/g,(m,b,g,a,y)=>+a>=1&&+a<=12?b+"@t"+y+"-"+iki(a)+"-"+iki(g)+" ":m);
@@ -411,7 +419,7 @@ function cumleyiAnla(metin,sonSinav={},BUGUN=bugun()){
   // cümlecik içinde kalan "bekle"
   for(const c of C) if(c.bekle){ c.ev.push({t:"Q",...c.bekle}); }
   // --- gün dağıtımı ---
-  const gunlu=C.filter(c=>c.gun); let akt=BUGUN;
+  const gunlu=C.filter(c=>c.gun); let akt=SECILI;
   const sonGunIdx=C.map(c=>!!c.gun).lastIndexOf(true);
   if(gunlu.length===1&&!C.slice(sonGunIdx).some(c=>c.ev.some(e=>e.t!=="S")||c.kitapSay)) C.forEach(c=>c.g=gunlu[0].gun);
   else C.forEach(c=>{ if(c.gun) akt=c.gun; c.g=akt; });
@@ -494,6 +502,10 @@ class Pdf{
   kutu(x,y,w,h,renk){ if(w>0&&h>0) this.o.push(`${rgb(renk)} rg ${x.toFixed(2)} ${(this.H-y-h).toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)} re f`); }
   sigdir(m,w,b,kalin){ const f=kalin?this.b:this.r; m=String(m); if(f.en(m,b)<=w) return m; while(m.length>1&&f.en(m+"…",b)>w) m=m.slice(0,-1); return m.trimEnd()+"…"; }
   satirla(m,w,b){ const out=[]; let c=""; for(const k of String(m).split(" ")){ const d=c?c+" "+k:k; if(this.r.en(d,b)>w&&c){out.push(c);c=k}else c=d } if(c) out.push(this.sigdir(c,w,b)); return out; }
+  // Yazı tipinde olmayan işaretleri (emoji gibi) ayıklar, satır sonlarını korur, uzun sözcüğü böler.
+  metin(x,w,m,{b=10.5,sat=15,ilk=0}={}){ const D={"’":"'","‘":"'","“":'"',"”":'"',"…":"...","–":"-","—":"-","•":"-","\t":" ","\u00a0":" "}; const T=[...String(m).normalize("NFC").replace(/\r/g,"")].map(c=>c==="\n"||this.r.harita[c.codePointAt(0)]?c:D[c]??"").join("");
+    for(const pr of T.split("\n")){ const L=[]; let c=""; for(let k of pr.trimEnd().split(/ +/)){ while(this.r.en(k,b)>w){ let n=k.length; while(n>1&&this.r.en(k.slice(0,n),b)>w) n--; if(c){L.push(c);c=""} L.push(k.slice(0,n)); k=k.slice(n) } const d=c?c+" "+k:k; if(this.r.en(d,b)>w&&c){L.push(c);c=k} else c=d } L.push(c);
+      for(const l of L){ this.yer(sat); this.y+=sat; if(l) this.yaz(x,this.y-4,l,{b}) } } }
   baslik(m){ this.yer(74); this.y+=20; this.yaz(this.M,this.y,m,{b:13,kalin:true}); this.y+=10; }
   tablo(kol,sat,{toplam}={}){ // kol:[{ad,w,h}]
     const X=[]; let x=this.M; for(const k of kol){X.push(x);x+=k.w} const en=x-this.M, bas=()=>{ this.kutu(this.M,this.y,en,20,"#4B45B2"); kol.forEach((k,i)=>this.yaz(k.h==="sag"?X[i]+k.w-6:X[i]+6,this.y+13.6,k.ad,{b:8.6,kalin:true,renk:"#FFFFFF",hiza:k.h||"sol"})); this.y+=20; };
@@ -523,8 +535,375 @@ class Pdf{
     const c=new Uint8Array(boy); let p=0; for(const u of par){c.set(u,p);p+=u.length} return c; }
 }
 
+// ---------- SÖZLER: her satır ekranda görünen bir söz (365 tane) ----------
+const SOZ=`Başaracaksın!
+Bugün de bir adım attın.
+Azim her şeyi yener.
+Az ama her gün.
+Bir soru daha, bir adım daha.
+Dünkü senden bir adım öndesin.
+Yavaş git, ama durma.
+Emek asla boşa gitmez.
+Zorlandığın yer, büyüdüğün yer.
+Hedefin seni bekliyor.
+Bugün ektiğini yarın toplarsın.
+Yorulursan dinlen, vazgeçme.
+Damlaya damlaya göl olur.
+Yapamadığın soru, öğreneceğin sorudur.
+Kendine güven, yolun açık.
+Her yanlış bir şey öğretir.
+Sakin ol, sırayla ilerle.
+İstikrar yetenekten güçlüdür.
+Takıldığın soruyu işaretle, geç, sonra dön.
+Denemeyi çözmek yetmez, yanlışına da bak.
+Paragrafta önce soru kökünü oku.
+Soru kökündeki olumsuz ekin altını çiz.
+Kolay soruyu önce al, zora vaktin kalsın.
+Turlama tekniği: önce bildiklerini topla.
+Bir soruyla inatlaşma, sınavla yarış.
+Emin değilsen şıkları eleyerek git.
+Yanlış defteri tut, haftada bir aç.
+Süre tutarak çöz, sınava alış.
+Her gün biraz paragraf, okuma hızını artırır.
+Her gün biraz problem, elini alıştırır.
+Formülü ezberleme, nereden geldiğini anla.
+Konuyu bitirince hemen soru çöz.
+Soru çözemiyorsan konuya kısa bir dönüş yap.
+Dün öğrendiğini bugün beş dakika tekrarla.
+Tekrar edilmeyen bilgi uçup gider.
+Aralıklı tekrar, tek seferlik ezberden iyidir.
+Kodlamayı sayfa sayfa yap, kaydırma.
+Optikte bir satır kaymasına dikkat et.
+Dört yanlış bir doğruyu götürür, aklında olsun.
+Hiç fikrin yoksa boş bırakmayı bil.
+İki şıkka indirdiysen soruyu yeniden oku.
+Grafik sorusunda önce eksenlere bak.
+Tablo sorusunda önce başlıkları oku.
+Geometride şekli kendin yeniden çiz.
+Şekle verilenleri yaz, gerisi görünür.
+Problemde ne istendiğini yuvarlak içine al.
+İşlem hatası, dikkatle azalır.
+Kâğıdı düzenli kullan, hatanı kolay bulursun.
+Birimi yaz, fizikte yarı yol tamam.
+Deneyi gözünde canlandır, soru kolaylaşır.
+Tarihte sebep ve sonucu birlikte öğren.
+Tarih şeridi çiz, olaylar yerine otursun.
+Haritaya bak, coğrafya aklında kalsın.
+Biyolojide kavramları kendi cümlenle anlat.
+Kimyada önce kavramı, sonra hesabı çöz.
+Felsefede sorunun istediği görüşü ara.
+Edebiyatta eseri dönemiyle birlikte öğren.
+Şiiri anlamak için bir kez daha oku.
+Dil bilgisini kısa kısa ama sık çalış.
+Uzun soru zor soru demek değildir.
+Kısa soru da tuzak kurabilir, dikkatli oku.
+Soruyu okumadan şıklara bakma.
+Aklına ilk gelen şıkkı bir kez daha tart.
+Cevabı değiştirmek için sağlam bir nedenin olsun.
+Zor konuyu zihnin en açıkken çalış.
+Her denemeden bir ders çıkar, birini düzelt.
+Netin değil, eksiğin yol gösterir.
+Deneme sonucu karne değil, haritadır.
+Yanlışının nedenini yanına yaz.
+Bilgi eksiği mi, dikkat mi? Önce onu bul.
+Çözümünü anladığın soruyu yarın yeniden çöz.
+Öğrendiğini birine anlat, daha iyi yerleşir.
+Anlatabiliyorsan öğrenmişsindir.
+Not alırken kısalt, kendi dilinle yaz.
+Kartlara yaz, yolda tekrar et.
+Bugün bir konu, bir test, bir tekrar.
+Tek kaynağı bitir, sonra yenisine geç.
+Kaynak çokluğu değil, bitirmek kazandırır.
+Çıkmış sorular sınavın dilini öğretir.
+Denemeni sınav saatinde çöz.
+Prova ne kadar gerçekse sınav o kadar tanıdık.
+Sınavda saatine ara sıra bak, sürekli değil.
+Önce doğruluk, sonra hız gelir.
+Hız, tekrarın hediyesidir.
+Telefon başka odada, aklın masada.
+Bugünün konusu yarına kalmasın.
+Masana otur, gerisi gelir.
+Canın istemese de on dakika başla.
+Başlamak, işin yarısıdır.
+Küçük hedef koy, bitir, yenisine geç.
+Planın basit olsun, uygulaman düzenli.
+Planın bozulduysa bugünden devam et.
+Kaçan günü kovalama, bugünü yakala.
+Bir işe bak, bitir, sonra ötekine geç.
+Aynı anda iki iş, iki yarım iştir.
+Kırk dakika çalış, kısa bir mola ver.
+Molada ekrana değil, pencereye bak.
+Mola da planın bir parçası.
+Masanı topla, zihnin de toplansın.
+Yarın ne çalışacağını akşamdan yaz.
+Sabahın ilk saati sana kalsın.
+Aynı saatte çalış, alışkanlık seni taşısın.
+Alışkanlık, isteğin yorulduğu yerde başlar.
+İsteğini bekleme, düzenini kur.
+Haftanın bir saatini tekrara ayır.
+Zor dersi araya koy, sona bırakma.
+Sevmediğin derse günde yirmi dakika ver.
+Sevmediğin ders, en çok net getirebilir.
+Bitirdiğin her testin yanına tik koy.
+Yaptığını yaz, ne kadar yol aldığını gör.
+Kayıt tutan, yolunu şaşırmaz.
+Ne çalıştığını yaz, ne eksik göresin.
+Kalemi eline al, okumak yetmez.
+Dersi derste dinle, akşamın hafiflesin.
+Anlamadığını sor, soru sormak cesarettir.
+Öğretmenine sorduğun soru aklında kalır.
+Boş geçen on dakika, on soru eder.
+Yolda bir paragraf, durakta bir tekrar.
+Vaktin yok değil, yerini bulmamış olabilir.
+Günü planla, hafta kendiliğinden düzelir.
+Bugün için üç iş seç, üçünü bitir.
+Önce önemliyi yap, sonra kolayı.
+Ertelediğin iş büyür, başladığın iş küçülür.
+Beş dakikalık işi şimdi yap.
+Sessiz bir köşe bul, orası senin olsun.
+Bildirimi kapat, dikkatini aç.
+Çalışırken çalış, dinlenirken dinlen.
+Bitmiş yarım saat, planlanmış üç saatten iyidir.
+Bugünü boş geçme, bir soru bile yeter.
+Zincirini kırma, bugün de bir halka ekle.
+Kendini dünkü hâlinle kıyasla.
+Kimsenin hızı senin hızın değil.
+Senin yolun, senin temponla güzel.
+Sen sandığından daha güçlüsün.
+Yapabilirsin, daha önce de yaptın.
+Bugün çözdüğün soru, geçen ay zordu.
+Ne kadar yol geldiğine de bak.
+Kendinle konuşurken nazik ol.
+Kendine inan, sonra kalemi al.
+Kendine verdiğin sözü tut.
+Bir netin değil, bir emeğin sahibisin.
+Bir sınav seni anlatmaya yetmez.
+Değerin netinle ölçülmez.
+Sen bir puandan çok daha fazlasısın.
+Bilmiyorum demek, öğrenmenin kapısıdır.
+Henüz yapamıyorsun, birazdan yapacaksın.
+Bir tek "henüz" çok şeyi değiştirir.
+Korkun varsa önemsediğin içindir.
+Heyecan düşmanın değil, enerjindir.
+Derin bir nefes al, bildiğin yerden başla.
+Aklın karışırsa bildiğin sorudan başla.
+Cesaret, korkarken de devam etmektir.
+Kendine bir şans daha ver.
+Hata yapmaktan korkan, yeni şey öğrenemez.
+Hatan seni küçültmez, düzeltmen büyütür.
+Başkasının neti senin yolunu kısaltmaz.
+Arkadaşının başarısına sevin, sıra sana da gelir.
+Yardım istemek zayıflık değildir.
+Seni sen yapan, bugünkü çaban.
+Bugün kendine teşekkür et.
+Emeğine sahip çık.
+Güven, her gün yapılan işten doğar.
+Hazırlık arttıkça kaygı azalır.
+Hazırlandıysan sakin olabilirsin.
+Elinden geleni yaptıysan için rahat olsun.
+İçindeki sesi umuda alıştır.
+Kendine en iyi arkadaş ol.
+Düştüysen kalk, tozunu silk, yürü.
+Bir adım atanın ikinci adımı kolaydır.
+Her gün gelen, sonunda varır.
+Damla taşı gücüyle değil, sürekliliğiyle deler.
+Bir gün değil, her gün.
+Az çalıştığın gün de sayılır.
+Bugün zorsa yarın daha hafif gelir.
+Devam edenler yolu bulur.
+Vazgeçmek kolay, devam etmek kazandırır.
+Son soruya kadar masadasın.
+Yokuş zorluyorsa yükseliyorsun demektir.
+Dağ, adım adım aşılır.
+Uzun yol, kısa adımlarla biter.
+Bir sayfa daha, sonra dinlen.
+Bugün on soru, ayda üç yüz soru.
+Günde yirmi sayfa, yılda bir raf kitap.
+Küçük adımlar büyük kapılar açar.
+Ter döken, yolu bilir.
+Başladığın testi bitir.
+Yarım bıraktığın konu seni bekliyor.
+Bir kez daha dene.
+Bu kez olmadıysa yolu değiştir, hedefi değil.
+Olmadı deme, daha olmadı de.
+Kararını verdin, şimdi adımını at.
+Kararlı insan, bahaneyle vakit geçirmez.
+Hedefini yaz, göreceğin yere as.
+Neden çalıştığını hatırla.
+Büyük hayal, küçük günlerle kurulur.
+Hayalini takvime yaz, plan olsun.
+Hedefin belliyse yol kısalır.
+Bugünkü çaban, yarınki seçeneğin.
+Çalıştıkça kapılar çoğalır.
+İstediğin bölüm, bugünkü masandan geçiyor.
+Bugün verdiğin emeği yarın sen toplayacaksın.
+Sözün olsun, bugün de çalışacaksın.
+Rüzgâr değişir, sen yönünü bil.
+Yoruldun ama durmadın, bu çok değerli.
+Disiplin, kendine yaptığın iyiliktir.
+Kimse görmese de emeğin birikiyor.
+Sessizce çalış, sonuç konuşsun.
+Bugünkü alın terin, yarınki gülüşün.
+Zorluk geçer, öğrendiğin kalır.
+Kaplumbağa da varır, yeter ki yürüsün.
+Yavaş ilerlemek, durmaktan iyidir.
+Kabuğuna çekilme, bir adım at.
+Kaplumbağa gibi: sakin, sabırlı, kararlı.
+Net bir günde artmaz, her gün hazırlanır.
+Sabır, beklerken çalışmaktır.
+Tohum toprakta görünmez, ama büyür.
+Meyve, mevsimini bekler.
+Bugün göremediğin gelişme birikiyor.
+Acele etme, sağlam öğren.
+Temel sağlamsa bina yükselir.
+Temeli atlama, sonra geri dönersin.
+Her şeyin bir vakti var, senin de.
+Bir konu bir günde oturmaz, sabret.
+Netlerin durduysa sabret, sıçrama yakındır.
+Dalgalı netler olağandır, yönüne bak.
+Bir kötü deneme, kötü bir yıl değildir.
+Bugün olmadıysa yarın yeni bir gün.
+Sabırla koruk helva olur.
+İşleyen demir ışıldar.
+Emek olmadan yemek olmaz.
+Bin bilsen de bir bilene danış.
+Taşıma suyla değirmen dönmez, düzen kur.
+Akan su yosun tutmaz.
+Gülü seven dikenine katlanır.
+Bugünün işini yarına bırakma.
+Sora sora yol bulunur.
+Sabrın sonu selamettir.
+Umut, en iyi yol arkadaşıdır.
+İçinde umut olanın yolu aydınlanır.
+İnan, sonra da çalış.
+İnandığın kadar değil, çalıştığın kadar.
+İnanç yol gösterir, emek yürütür.
+Sen çalış, gerisi için içini ferah tut.
+Elinden geleni yap, sonucu sakince bekle.
+Her emek bir gün karşılığını bulur.
+İyi niyetle başla, gayretle sürdür.
+Yağmurdan sonra toprak güzel kokar.
+Kış uzun sürse de bahar gelir.
+Bir kapı kapanırsa öbürüne bak.
+Bugün bir ışık yak, küçük de olsa.
+Güzel günler, çalışılmış günlerden doğar.
+Her sabah yeni bir başlangıçtır.
+Bugün temiz bir sayfa aç.
+Şükret, nefes al, devam et.
+Seni sevenler sana güveniyor.
+Yalnız değilsin, bu yolda çok kişisiniz.
+Bir gülümse, sonra devam et.
+Kendine gülümse, yüzün de zihnin de açılır.
+Uykunu alan zihin, soruyu çabuk görür.
+Uykudan çalma, hafızandan çalarsın.
+İyi uyku, en iyi tekrardır.
+Kahvaltını yap, zihnin açılsın.
+Su iç, omuzlarını gevşet, devam et.
+Kalk, biraz yürü, öyle dön.
+Gözlerini dinlendir, uzağa bak.
+Temiz hava, taze akıl.
+Pencereyi aç, odanla zihnin havalansın.
+Sırtını dik tut, nefesin açılsın.
+Üç derin nefes, sonra ilk soru.
+Zihnin yorulduysa dersini değiştir.
+Yorgunken kolay tekrar yap.
+Dinlenmek de çalışmanın parçası.
+Bugün yorulduysan yarın erken başla.
+Kaygı gelirse adını koy, sonra soruna dön.
+Sınavı değil, önündeki soruyu düşün.
+Şu an yalnızca bu soru var.
+Geçen soruyu bırak, sıradakine bak.
+Bir sorunun moralini bozmasına izin verme.
+Kalbin hızlandıysa nefesini yavaşlat.
+Kıyas yorar, emek güçlendirir.
+Kötü geçen gün de öğretir.
+Dert etme, not et.
+Aklındakini yaz, zihnin hafiflesin.
+Kendine not bırak, yarın sana güç versin.
+Spor yap, zihnin de güçlensin.
+Bir dostunla konuş, yükün hafiflesin.
+Ailenle bir çay iç, sonra dön.
+Bugün kendine küçük bir ödül ver.
+Bitirdiğin iş için kendini kutla.
+Oku, kelimelerin çoğalsın.
+Okuyan, soruyu da hızlı anlar.
+Bugün on sayfa kitap, yarına yatırım.
+Kitap, sessiz bir öğretmendir.
+Kelime bilen, paragrafta kaybolmaz.
+Merak eden, daha kolay öğrenir.
+Neden diye sor, konu açılsın.
+Bilgi, paylaştıkça çoğalır.
+Öğrenmek, kendine yaptığın en güzel hediye.
+Her konu yeni bir pencere açar.
+Bildiklerin, bilmediklerine köprüdür.
+Bugün yeni bir şey öğrendin mi?
+Bir kavramı tam öğren, on soru çözülsün.
+Anlamak zaman ister, kendine zaman tanı.
+Zor soru, iyi bir öğretmendir.
+Çözemediğin soruya teşekkür et, eksiğini gösterdi.
+Bir yanlışını düzelt, bir net kazan.
+Yanlışını seven, doğruyu bulur.
+Eksiğini bilen, yarı yoldadır.
+Eksiğini görmek güçtür, kapatmak emek.
+Bugün hangi eksiğini kapatacaksın?
+Bir eksik bugün, bir eksik yarın.
+Kolay konuyu da ihmal etme.
+Bildiğin konudan soru kaçırma.
+Dikkat, bedava nettir.
+Soruyu aceleyle okuma, bir kelime değiştirir.
+"En az", "en çok", "kesinlikle": bu kelimelere dikkat.
+"Değildir" sözcüğünü kaçırma.
+Verilen her bilgi bir işe yarar.
+Kullanmadığın bir bilgi varsa soruya dön.
+Sayı ver, dene, gör.
+Şıklardan geri gitmek de bir yoldur.
+Büyük soruyu küçük parçalara böl.
+Çözümü yaz, aklında tutma.
+Sonucu bulunca soruyu yeniden oku.
+Yaklaşık hesap yap, saçma şıkkı ele.
+Denklemi kur, gerisi işlem.
+Konu testi öğretir, karma test hatırlatır.
+Karma soru çöz, konular birbirine karışmasın.
+Son haftalarda yeni kaynak değil, tekrar.
+Sınavdan önceki gece kitap değil, uyku.
+Sınav çantanı akşamdan hazırla.
+Sınav yerini önceden gör, sabahın rahat olsun.
+Sınavda ilk dakika nefes, sonra kalem.
+Başta zorlanırsan panik yok, tur atarsın.
+Vaktin kaldıysa işaretlediklerine dön.
+Bir ders kötü geçse de öbürü yeni başlangıç.
+Sınav bir gün, emeğin bir ömür.
+Provasını yaptığın işten korkma.
+Sahne senin, hazırsın.
+Bugünün emeği, sınav gününün rahatlığı.
+Son düzlüğü de koş, bırakma.
+Bayrağa her gün biraz daha yakınsın.
+Çalıştıysan sınav da bir deneme gibidir.
+Bugün neyi başardın? Bir düşün.
+Yazdığın her kayıt, emeğinin izi.
+Rozetler senin emeğini anlatıyor.
+Zincirin uzuyor, sen güçleniyorsun.
+Dün dünde kaldı, bugün senin.
+Şimdi başla, mükemmeli bekleme.
+Mükemmel değil, düzenli ol.
+Bir adım yeter, yolun gerisi açılır.
+Yarın teşekkür edeceğin işi bugün yap.
+Hadi, bir test daha. Yanındayız.
+Kendi hikâyeni bugün yazıyorsun.
+Yolun uzun olabilir, ama yön doğru.
+Gayret senden, güzel günler yakın.
+Bugün dünden bir soru fazla.
+Ne kadar değil, ne kadar düzenli.
+Kendinle yarış, kendini geç.
+Bir hedef, bir plan, bir adım.
+Çalışmak yorar, pişmanlık daha çok yorar.
+İyi çalıştın, şimdi biraz soluklan.
+Bugün de buradasın, işte kararlılık bu.
+Masadan gururla kalk.
+Sen yürüdükçe yol kısalıyor.`.split("\n");
+
 // ---------- DEPO ----------
-const SURUM="2.7", BICIM=1, ANAHTAR="yks-calisma-takip";
+const SURUM="2.8", BICIM=1, ANAHTAR="yks-calisma-takip";
 const $=(s,k=document)=>k.querySelector(s), $$=(s,k=document)=>[...k.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
@@ -534,7 +913,7 @@ let depoVar=true;
 try{ localStorage.setItem(ANAHTAR+"-deneme","1"); depoVar=localStorage.getItem(ANAHTAR+"-deneme")==="1"; localStorage.removeItem(ANAHTAR+"-deneme"); }catch(e){ depoVar=false }
 const ONIZLEME=document.documentElement.dataset.paket==="onizleme";
 if(location.protocol==="content:"||location.protocol==="data:") depoVar=false;
-const bosVeri=()=>({uygulama:"yks-calisma-takip",bicim:BICIM,ogrenci:{ad:"",sinif:""},kayitlar:[],denemeler:[],ayar:{ilk:bugun(),sonYedek:null,sonSinav:{}}});
+const bosVeri=()=>({uygulama:"yks-calisma-takip",bicim:BICIM,ogrenci:{ad:"",sinif:""},kayitlar:[],denemeler:[],notlar:[],ayar:{ilk:bugun(),sonYedek:null,sonSinav:{}}});
 // Eski biçimleri yeniye taşır. İleride bicim=2 çıkarsa buraya "if(v.bicim===1){...; v.bicim=2}" eklenir.
 function tasi(v){
   if(!v||v.uygulama!=="yks-calisma-takip"||!Array.isArray(v.kayitlar)) throw new Error("tanınmadı");
@@ -542,7 +921,8 @@ function tasi(v){
   const b=bosVeri(), say=x=>{x=Math.round(+x);return x>0&&x<1e6?x:0};
   return {...b,bicim:BICIM,ogrenci:{ad:String(v.ogrenci?.ad||"").slice(0,80),sinif:String(v.ogrenci?.sinif||"").slice(0,20)},ayar:{...b.ayar,...(v.ayar||{})},
     kayitlar:v.kayitlar.filter(k=>k&&k.id&&DERS[k.ders]&&/^\d{4}-\d\d-\d\d$/.test(k.gun)).map(k=>({id:String(k.id),gun:k.gun,ders:k.ders,dk:say(k.dk),konu:String(k.konu||"").slice(0,200),soru:say(k.soru),dogru:say(k.dogru),yanlis:say(k.yanlis),sayfa:say(k.sayfa),bitti:say(k.bitti),ek:+k.ek||0,deg:+k.deg||0})),
-    denemeler:(Array.isArray(v.denemeler)?v.denemeler:[]).filter(x=>x&&x.id&&(x.tur==="TYT"||x.tur==="AYT")&&/^\d{4}-\d\d-\d\d$/.test(x.gun)&&x.ders).map(x=>({id:String(x.id),gun:x.gun,tur:x.tur,ad:String(x.ad||"").slice(0,60),ders:Object.fromEntries(Object.entries(x.ders).filter(([d])=>DERS[d]?.s===x.tur).map(([d,a])=>[d,[say(a?.[0]),say(a?.[1])]])),ek:+x.ek||0,deg:+x.deg||0}))};
+    denemeler:(Array.isArray(v.denemeler)?v.denemeler:[]).filter(x=>x&&x.id&&(x.tur==="TYT"||x.tur==="AYT")&&/^\d{4}-\d\d-\d\d$/.test(x.gun)&&x.ders).map(x=>({id:String(x.id),gun:x.gun,tur:x.tur,ad:String(x.ad||"").slice(0,60),ders:Object.fromEntries(Object.entries(x.ders).filter(([d])=>DERS[d]?.s===x.tur).map(([d,a])=>[d,[say(a?.[0]),say(a?.[1])]])),ek:+x.ek||0,deg:+x.deg||0})),
+    notlar:(Array.isArray(v.notlar)?v.notlar:[]).filter(x=>x&&x.id&&/^\d{4}-\d\d-\d\d$/.test(x.gun)&&String(x.metin||"").trim()).map(x=>({id:String(x.id),gun:x.gun,saat:/^\d\d\.\d\d$/.test(x.saat)?x.saat:"",sinif:String(x.sinif||"").slice(0,20),metin:String(x.metin).slice(0,3000),ek:+x.ek||0,deg:+x.deg||0}))};
 }
 function oku(){ if(!depoVar) return bosVeri(); let h=null; try{h=localStorage.getItem(ANAHTAR); if(!h) return bosVeri(); return tasi(JSON.parse(h))}catch(e){ try{localStorage.setItem(ANAHTAR+"-bozuk",h)}catch(_){} return bosVeri() } }
 let V=oku();
@@ -672,15 +1052,16 @@ function bildirimler(){ let h=""; const B=bugun(),A=V.ayar,G=gunler();
     if(gn>=7&&!(A.yedekSonra>Date.now())) h+=`<div class="not"><h3>Yedek alma zamanı</h3><p>${A.sonYedek?`Son yedeğin ${gn} gün önce.`:"Henüz hiç yedek almadın."} Kendi WhatsApp'ına gönder, kayıtların güvende olsun.</p><div class="sat"><button class="kd" data-e="yedekAl">Yedek al</button><button class="kd" data-e="yedekSonra">Yarın hatırlat</button></div></div>` }
   return h }
 function gunSayfa(){ const B=bugun(),K=gunKayit(GUN),DN=denemeAra(GUN,GUN),G=gunler(),p=pzt(GUN),d=tarih(GUN), et=GUN===B?"Bugün, ":GUN===ekle(B,-1)?"Dün, ":"";
-  return bildirimler()+`<section class="kutu"><h2><label for="hizli">Ne çalıştın?</label></h2><textarea id="hizli" rows="2" enterkeyhint="send" placeholder="Türkçeden 20 soru çözdüm, matematik 2 saat, 30 sayfa kitap okudum"></textarea>
-  <div class="sat"><button class="dug mor" id="soyle" data-e="soyle"></button><button class="dug gunes" data-e="yeni"><i>➕</i>Manuel ekle</button></div></section>
-  <section class="kutu"><div class="gunust"><button class="ok" data-e="gunGit" data-y="-1" aria-label="Önceki gün">${SIM.sol}</button><div class="gunad"><b>${GUNLER[d.getDay()]}</b><span>${et}${d.getDate()} ${AYLAR[d.getMonth()]} ${d.getFullYear()}</span></div><button class="ok" data-e="gunGit" data-y="1" aria-label="Sonraki gün" ${GUN>=B?"disabled":""}>${SIM.sag}</button></div>
-  <div class="hafta">${[0,1,2,3,4,5,6].map(i=>{const g=ekle(p,i);return `<button data-e="gunSec" data-g="${g}" class="${g===GUN?"sec":""} ${G.has(g)?"var":""}" ${g>B?"disabled":""} aria-label="${uzunTarih(g)}">${GUNK[(i+1)%7]}<b>${tarih(g).getDate()}</b><i></i></button>`}).join("")}</div>
+  return bildirimler()+`<section class="kutu"><div class="gunust"><button class="ok" data-e="gunGit" data-y="-1" aria-label="Önceki gün">${SIM.sol}</button><div class="gunad"><b>${GUNLER[d.getDay()]}</b><span>${et}${d.getDate()} ${AYLAR[d.getMonth()]} ${d.getFullYear()}</span></div><button class="ok" data-e="gunGit" data-y="1" aria-label="Sonraki gün" ${GUN>=B?"disabled":""}>${SIM.sag}</button></div>
+  <div class="hafta">${[0,1,2,3,4,5,6].map(i=>{const g=ekle(p,i);return `<button data-e="gunSec" data-g="${g}" class="${g===GUN?"sec":""} ${G.has(g)?"var":""}" ${g>B?"disabled":""} aria-label="${uzunTarih(g)}${G.has(g)?", kayıt var":""}">${GUNK[(i+1)%7]}<b>${tarih(g).getDate()}</b><i></i></button>`}).join("")}</div>
   <button class="dug beyaz tam" data-e="takvim"><i>📅</i>Takvimden gün seç</button></section>
-  <section class="kutu" id="defter"><h2>${GUN===B?"Bugünün kayıtları":GUN===ekle(B,-1)?"Dünün kayıtları":d.getDate()+" "+AYLAR[d.getMonth()]+" kayıtları"}</h2>${K.length||DN.length?DN.map(x=>denemeSatir(x)).join("")+K.map(kayitSatir).join(""):`<div class="bos"><em>🐢</em><b>Bu gün boş</b>${GUN===B?"İlk kaydını ekle, kaplumbağa uyansın.":"Sonradan da ekleyebilirsin: Manuel ekle bu güne yazar."}</div>`}</section>` }
-function takvimAc(ay){ takAy=ay||GUN.slice(0,7); const [y,m]=takAy.split("-").map(Number), son=new Date(y,m,0).getDate(), bos=(new Date(y,m-1,1).getDay()+6)%7, B=bugun(), puan={}; for(const k of V.kayitlar) if(k.gun.startsWith(takAy)) puan[k.gun]=(puan[k.gun]||0)+k.dk+k.soru*1.5+k.sayfa*2;
-  const enc=Math.max(1,...Object.values(puan)), sev=p=>!p?"":p<enc*.4?"y1":p<enc*.72?"y2":"y3";
-  ac("Hangi gün?",`<div class="kart"><div class="gunust"><button class="ok" data-e="takGit" data-y="-1" aria-label="Önceki ay">${SIM.sol}</button><div class="gunad"><b>${AYLAR[m-1]} ${y}</b></div><button class="ok" data-e="takGit" data-y="1" aria-label="Sonraki ay" ${takAy>=B.slice(0,7)?"disabled":""}>${SIM.sag}</button></div><div class="takvim">${[1,2,3,4,5,6,0].map(i=>`<span>${GUNK[i]}</span>`).join("")}${"<i></i>".repeat(bos)}${Array.from({length:son},(_,i)=>{const g=takAy+"-"+iki(i+1);return `<button data-e="takSec" data-g="${g}" class="${sev(puan[g])} ${g===GUN?"sec":""}" ${g>B?"disabled":""} aria-label="${uzunTarih(g)}">${i+1}</button>`}).join("")}</div><p class="ipucu" style="text-align:center">Mavisi koyu olan günlerde daha çok çalışmışsın.</p></div>`,`<button class="dug beyaz" data-e="takSec" data-g="${B}">Bugüne dön</button>`) }
+  <section class="kutu"><h2><label for="hizli">${GUN===B?"Bugün ne çalıştın?":GUN===ekle(B,-1)?"Dün ne çalıştın?":d.getDate()+" "+AYLAR[d.getMonth()]+": Ne çalıştın?"}</label></h2><textarea id="hizli" rows="2" enterkeyhint="send" placeholder="Türkçeden 20 soru çözdüm, matematik 2 saat, 30 sayfa kitap okudum"></textarea><p class="ipucu dinleyor" id="sesDurum" aria-live="polite" hidden></p>
+  <div class="sat"><button class="dug mor" id="soyle" data-e="soyle"></button><button class="dug gunes" data-e="yeni"><i>➕</i>Manuel ekle</button></div><button class="gzl tam" id="devam" data-e="sesDevam" hidden>🎤 Söylemeye devam et</button></section>
+  <section class="kutu" id="defter"><h2>${GUN===B?"Bugünün kayıtları":GUN===ekle(B,-1)?"Dünün kayıtları":d.getDate()+" "+AYLAR[d.getMonth()]+" kayıtları"}</h2>${K.length||DN.length?DN.map(x=>denemeSatir(x)).join("")+K.map(kayitSatir).join(""):`<div class="bos"><em>🐢</em><b>Bu gün boş</b>${GUN===B?"İlk kaydını ekle, kaplumbağa uyansın.":"Sonradan da ekleyebilirsin: Yazdıkların bu güne girer."}</div>`}</section>
+  ${notKutu()}` }
+function takvimAc(ay){ takAy=ay||GUN.slice(0,7); const [y,m]=takAy.split("-").map(Number), son=new Date(y,m,0).getDate(), bos=(new Date(y,m-1,1).getDay()+6)%7, B=bugun(), puan={}, dolu=gunler(); for(const k of V.kayitlar) if(k.gun.startsWith(takAy)) puan[k.gun]=(puan[k.gun]||0)+k.dk+k.soru*1.5+k.sayfa*2;
+  const enc=Math.max(1,...Object.values(puan)), sev=g=>{ const p=puan[g]||0; return !dolu.has(g)?"":p<enc*.4?"y1":p<enc*.72?"y2":"y3" };
+  ac("Hangi gün?",`<div class="kart"><div class="gunust"><button class="ok" data-e="takGit" data-y="-1" aria-label="Önceki ay">${SIM.sol}</button><div class="gunad"><b>${AYLAR[m-1]} ${y}</b></div><button class="ok" data-e="takGit" data-y="1" aria-label="Sonraki ay" ${takAy>=B.slice(0,7)?"disabled":""}>${SIM.sag}</button></div><div class="takvim">${[1,2,3,4,5,6,0].map(i=>`<span>${GUNK[i]}</span>`).join("")}${"<i></i>".repeat(bos)}${Array.from({length:son},(_,i)=>{const g=takAy+"-"+iki(i+1);return `<button data-e="takSec" data-g="${g}" class="${sev(g)} ${g===GUN?"sec":""}" ${g>B?"disabled":""} aria-label="${uzunTarih(g)}${dolu.has(g)?", kayıt var":""}">${i+1}</button>`}).join("")}</div><p class="takac"><i></i>Yeşil günlerde kaydın var. Koyu yeşilse daha çok çalışmışsın.</p></div>`,`<button class="dug beyaz" data-e="takSec" data-g="${B}">Bugüne dön</button>`) }
 const sek=(sec,ad,L)=>`<div class="sek">${L.map(([k,t])=>`<button data-e="${ad}" data-v="${k}" aria-pressed="${k===sec}">${t}</button>`).join("")}</div>`;
 function donemSecici(tur,g,ad){ if(tur==="tum") return `<div class="donem"><b>${donemAd(tur,g)}</b></div>`; const [,b]=aralik(tur,g); return `<div class="donem"><button class="ok" data-e="${ad}Git" data-y="-1" aria-label="Önceki">${SIM.sol}</button><b>${donemAd(tur,g)}</b><button class="ok" data-e="${ad}Git" data-y="1" aria-label="Sonraki" ${b>=bugun()?"disabled":""}>${SIM.sag}</button></div>` }
 function istSayfa(){ const R=rozetler(), al=R.filter(r=>r.al), sira=R.filter(r=>!r.al), kutu=r=>`<div class="${r.al?"al":""}"><em>${r.e}</em><b>${r.ad}</b>${r.al?"<small>Kazandın!</small>":`<span class="c"><i style="width:${100*r.v/r.h}%"></i></span><small>${say(r.v)} / ${say(r.h)}</small>`}</div>`;
@@ -717,15 +1098,16 @@ function raporHTML(){ if(ist.suz==="deneme") return denemeHTML(); const R=hesap(
   ${L.length>2&&!kit?`<section class="kutu"><h2>🏆 En çok çalıştıkların</h2><div class="pod">${P.map((x,i)=>{const d=DERS[x.id],r=AILE[d.aile];return `<div><em>${r.e}</em><span>${esc(d.s+" "+kisaAd(d))}</span><small>${f==="dk"?sureYaz(x.dk):say(x.soru)+" soru"}</small><u style="height:${bo[i]}px;background:${r.r}">${md[i]}</u></div>`}).join("")}</div>${L.length>3?`<p class="az">En az çalışılan: <b>${esc(tamAd(DERS[L[L.length-1].id]))}</b>, ${f==="dk"?sureYaz(L[L.length-1].dk):say(L[L.length-1].soru)+" soru"}</p>`:""}</section>`:""}
   ${L.length&&!kit?`<section class="kutu"><h2>Ders ders</h2>${ist.tur==="gun"?sec:""}${cubuklar(L,f)}${yok.length&&yok.length<9?`<p class="az">Seni bekleyen TYT dersleri: <b>${yok.map(d=>d.ad).join(", ")}</b></p>`:""}<details><summary>Hepsini tabloda gör</summary><table><thead><tr><th>Ders</th><th>Süre</th><th>Soru</th><th>Sayfa</th></tr></thead><tbody>${R.dersler.map(x=>`<tr><td>${esc(DERS[x.id].s+" "+kisaAd(DERS[x.id]))}</td><td>${sureYaz(x.dk)}</td><td>${say(x.soru)}</td><td>${say(x.sayfa)}</td></tr>`).join("")}</tbody></table></details></section>`:""}
   ${dy&&!kit?`<section class="kutu"><h2>Doğru ve yanlış</h2><div class="dy"><i style="flex:${Math.max(t.dogru,.01)};background:var(--yesil)">${say(t.dogru)}</i><i style="flex:${Math.max(t.yanlis,.01)};background:var(--mercan)">${say(t.yanlis)}</i></div><p class="ipucu">${say(dy)} sorunun <b>yüzde ${Math.round(100*t.dogru/dy)}</b> kadarı doğru.</p></section>`:""}` }
+const sinifAd=x=>/^\d+$/.test(x)?x+". sınıf":x;
 function ayarSayfa(){ const A=V.ayar; const s=(e,r,em,b,k)=>`<button data-e="${e}"><span class="em" style="background:${r}">${em}</span><span><b>${b}</b><small>${k}</small></span></button>`;
-  return `<section class="kutu liste">${s("bilgi","#E3EAFF","🎓","Adım ve sınıfım",V.ogrenci.ad||V.ogrenci.sinif?esc([V.ogrenci.ad,/^\d+$/.test(V.ogrenci.sinif)?V.ogrenci.sinif+". sınıf":V.ogrenci.sinif].filter(Boolean).join(", ")):"Raporun üstünde yazar, bir kez girmen yeter")}${s("ogretmen","#FFE1DC","📤","Öğretmene gönder","Haftalık ya da aylık raporun PDF olarak gider")}</section>
+  return `<section class="kutu liste">${s("bilgi","#E3EAFF","🎓","Adım ve sınıfım",V.ogrenci.ad||V.ogrenci.sinif?`<span class="kim">${V.ogrenci.ad?`<span class="kad">${esc(V.ogrenci.ad)}</span>`:""}${V.ogrenci.sinif?`<span class="ksn">${esc(sinifAd(V.ogrenci.sinif))}</span>`:""}</span>`:"Raporun üstünde yazar, bir kez girmen yeter")}${s("notlar","#FFF3CC","📝","Kendime notlarım",V.notlar.length?V.notlar.length+" notun var":"Aklında kalsın istediklerini yaz")}${s("ogretmen","#FFE1DC","📤","Öğretmene gönder","Haftalık ya da aylık raporun PDF olarak gider")}</section>
   <section class="kutu liste">${s("yedekAl","#D8F3E7","💾","Yedek al",A.sonYedek?"Son yedek: "+uzunTarih(anahtar(new Date(A.sonYedek))):"Bütün kayıtların tek dosyada")}<label><span class="em" style="background:#FFF3CC">📂</span><span><b>Yedekten yükle</b><small>Yedek dosyanı seç, kayıtların geri gelsin</small></span><input type="file" id="yedekDosya" class="gizli"></label></section>
   <section class="kutu liste">${s("sorun","#FFE1DC","🛠️","Sorun bildir","Bir şey çalışmıyorsa öğretmenine yaz")}${s("gorus","#FFF3CC","💡","Görüş bildir","Beğendiğini ya da aklına gelen fikri yaz")}</section>
   <section class="kutu liste">${s("gizlilik","#D8F3E7","🔒","Gizlilik ve izinler","Verilerin nerede durur, program neye erişir")}${s("hakkinda","#E9E1FF","💜","Hakkında","Kurulum, tablet ve bilgisayarda kullanma, eşitleme")}</section>` }
 
 // ---------- AÇILIR SAYFA ----------
 let acik=false, tarihce=false, geriOdak=null;
-function ac(baslik,ic,eylem="",geri=""){ if(!acik){ geriOdak=document.activeElement; acik=true; $("#kabuk").inert=true; $("#alt").inert=true; document.body.style.overflow="hidden"; try{ history.pushState({yks:1},""); tarihce=true }catch(e){ tarihce=false } }
+function ac(baslik,ic,eylem="",geri=""){ sesBirak(); if(!acik){ geriOdak=document.activeElement; acik=true; $("#kabuk").inert=true; $("#alt").inert=true; document.body.style.overflow="hidden"; try{ history.pushState({yks:1},""); tarihce=true }catch(e){ tarihce=false } }
   $("#perde").hidden=false; $("#yaprak h2").textContent=baslik; const gb=$("#geri"); gb.hidden=!geri; gb.dataset.e=geri; $("#icerik").innerHTML=ic; $("#eylem").innerHTML=eylem; $("#icerik").scrollTop=0; $("#yaprak").focus({preventScroll:true}) }
 function kapa(geri){ if(!acik) return; acik=false; dSakla(); if(tDolu().length) yarim={gun:taslak.kartlar[0].gun,sinav:taslak.kartlar[0].sinav||"TYT",deger:taslak.deger}; taslak=null; $("#perde").hidden=true; $("#kabuk").inert=false; $("#alt").inert=false; document.body.style.overflow=""; if(tarihce&&!geri){ tarihce=false; try{history.back()}catch(e){} } tarihce=false; try{geriOdak?.focus?.({preventScroll:true})}catch(e){} }
 addEventListener("popstate",()=>{ if(acik&&tarihce) kapa(true) });
@@ -745,7 +1127,7 @@ function alanlar(k,i){ const d=DERS[k.ders];
   if(d.id==="kitap") return `<div class="alan"><label for="ks${i}">Sayfa sayısı</label>${adim("sayfa",k.sayfa,"ks"+i,5)}${cipSay("sayfa",[10,20,50]," sayfa")}</div>${taslak.mod==="yeni"?"":`<div class="alan"><button class="onay" role="checkbox" aria-checked="${k.bitti>0}" data-e="kBitti"><i>${SIM.tik}</i>${k.bitti>1?k.bitti+" kitap bitirdim":"Bir kitap bitirdim"}</button></div>`}`;
   const L=d.konu.flatMap(g=>g[1]), kendi=k.kendi||(k.konu&&!L.includes(k.konu)), acik2=k.ayr||k.konu||k.dogru||k.yanlis||k.sayfa;
   return `<div class="alan"><label for="sr${i}">Çözülen soru sayısı</label>${adim("soru",k.soru,"sr"+i,5)}${cipSay("soru",[10,20,50])}</div>
-  <div class="alan"><span class="et">Çalışılan süre</span><div class="i2">${n1("sa","Saat",Math.floor(k.dk/60),2)}${n1("dak","Dakika",k.dk%60,3)}</div><div class="cips">${[[15,"+15 dk"],[30,"+30 dk"],[60,"+1 saat"]].map(x=>`<button class="cip" data-e="kSure" data-v="${x[0]}">${x[1]}</button>`).join("")}</div></div>
+  <div class="alan"><span class="et">Çalışılan süre</span><div class="i2">${n1("sa","Saat",Math.floor(k.dk/60),2)}${n1("dak","Dakika",k.dk%60,4)}</div><div class="cips">${[[15,"+15 dk"],[30,"+30 dk"],[60,"+1 saat"]].map(x=>`<button class="cip" data-e="kSure" data-v="${x[0]}">${x[1]}</button>`).join("")}</div></div>
   <details class="alan" ${acik2?"open":""}><summary>Konu, doğru yanlış, sayfa <small>(istersen)</small></summary>
   <label for="kn${i}" class="ipucu">Konu</label><select class="g" id="kn${i}" data-f="konu"><option value="">Konu seç</option>${d.konu.map(g=>`<optgroup label="${esc(g[0])}">${g[1].map(x=>`<option ${!kendi&&x===k.konu?"selected":""}>${esc(x)}</option>`).join("")}</optgroup>`).join("")}<option value="@" ${kendi?"selected":""}>Listede yok, kendim yazayım</option></select>${kendi?`<input class="g" style="margin-top:8px" maxlength="120" data-f="konuYaz" value="${esc(k.konu)}" placeholder="Konuyu yaz" aria-label="Konuyu yaz">`:""}
   <div class="i3" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:12px">${n1("dogru","Doğru",k.dogru)}${n1("yanlis","Yanlış",k.yanlis)}${n1("sayfa","Sayfa",k.sayfa)}</div></details>` }
@@ -755,14 +1137,14 @@ function manuel(){ const k=taslak.kartlar[0];
   if(!k.sinav) return ac("Manuel ekle",`<p class="bilgi"><b>${uzunTarih(k.gun)}</b> için ne eklemek istersin?</p><div class="uc">${[["TYT","📘","TYT dersleri","Türkçe, matematik, fen, sosyal","mavi"],["AYT","🚀","AYT dersleri","Edebiyat, matematik, fen, sosyal","mor"],["KİTAP","📚","Kitap okuma","Yalnızca sayfa sayısı","yesil"],["DENEME","🎯","Deneme sonucu gir","Doğru ve yanlışını yaz, netin hesaplansın","mercan"]].map(x=>`<button data-e="mSinav" data-v="${x[0]}" style="background:var(--${x[4]});box-shadow:0 7px 0 var(--${x[4]}2)"><em>${x[1]}</em><span><b>${x[2]}</b><span>${x[3]}</span></span></button>`).join("")}</div>`);
   if(!k.ders) return tablo();
   ac("Kitap okuma",`<div class="kart" data-i="0">${cipGun(k)}${alanlar(k,0)}${hataYaz(k)}</div>`,`<button class="dug yesil" data-e="kKaydet"><i>✅</i>Kaydet</button>`,"mSinavlar") }
-// taslak.deger: {dersId:{soru,dk}}. TYT ve AYT arasında geçince yazılanlar durur.
+// taslak.deger: {dersId:{soru,sa,dak,dk}}. dk her zaman toplam dakikadır. Geri dönüp öteki sınav seçilince yazılanlar durur, birlikte kaydedilir.
 let yarim=null;
 const tDolu=()=>Object.entries(taslak?.deger||{}).filter(([,x])=>x.soru||x.dk);
 function tablo(){ const k=taslak.kartlar[0], c=$("#icerik"), y=$(".tbl",c)?c.scrollTop:0; taslak.deger??={};
-  ac("Derslerini yaz",`<div class="kart" data-i="0" style="padding-bottom:12px">${cipGun(k)}</div>${sek(k.sinav,"tSinav",[["TYT","TYT"],["AYT","AYT"]])}<div class="tbl"><div class="tbas"><span>Ders</span><span>Soru</span><span>Süre (dk)</span></div>${DERSLER.filter(d=>d.s===k.sinav).map(d=>{ const x=taslak.deger[d.id]||{}, A=AILE[d.aile], ku=(f,ad)=>`<input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" enterkeyhint="next" autocomplete="off" data-t="${f}" data-d="${d.id}" value="${x[f]||""}" placeholder="0" aria-label="${esc(d.ad)} ${ad}">`; return `<div class="tsat ${x.soru||x.dk?"dolu":""}" style="--r:${A.r};--a:${A.a}"><span class="tad"><em>${A.e}</em><span>${esc(kisaAd(d))}<small>${x.dk>=60?sureYaz(x.dk):""}</small></span></span>${ku("soru","soru sayısı")}${ku("dk","süre, dakika")}</div>` }).join("")}</div><p class="ipucu">Yalnızca çalıştıklarını doldur. 1 saat 60 dakikadır. Konu, doğru ve yanlış sayısını da yazmak istersen kaydettikten sonra o dersin altındaki <b>➕ Konu, doğru ve yanlış sayısı ekle</b> düğmesine dokun.</p>`,
+  ac(k.sinav+" derslerin",`<div class="kart" data-i="0" style="padding-bottom:12px">${cipGun(k)}</div><div class="tbl sur"><div class="tbas"><span>Ders</span><span>Çözülen soru</span><span class="cift">Çalışılan süre<small><u>saat</u><u>dakika</u></small></span></div>${DERSLER.filter(d=>d.s===k.sinav).map(d=>{ const x=taslak.deger[d.id]||{}, A=AILE[d.aile], ku=(f,ad,ml,yer)=>`<input type="text" inputmode="numeric" pattern="[0-9]*" maxlength="${ml}" enterkeyhint="next" autocomplete="off" data-t="${f}" data-d="${d.id}" value="${x[f]||""}" placeholder="${yer}" aria-label="${esc(d.ad)} ${ad}">`; return `<div class="tsat ${x.soru||x.dk?"dolu":""}" style="--r:${A.r};--a:${A.a}"><span class="tad"><em>${A.e}</em><span>${esc(kisaAd(d))}</span></span>${ku("soru","çözülen soru",4,"0")}${ku("sa","çalışılan süre, saat",2,"sa")}${ku("dak","çalışılan süre, dakika",4,"dk")}</div>` }).join("")}</div><p class="ipucu">Yalnızca çalıştıklarını doldur. Dakikaya 98 yazarsan ben onu 1 saat 38 dakika yaparım. Konu, doğru ve yanlış sayısını da yazmak istersen kaydettikten sonra o dersin altındaki <b>➕ Konu, doğru ve yanlış sayısı ekle</b> düğmesine dokun.</p>`,
    `<p class="ttop" id="ttop"></p><button class="dug yesil" id="tkay" data-e="tKaydet"></button>`,"mSinavlar"); c.scrollTop=y; tToplam() }
-function tToplam(){ const D=tDolu(), t=D.reduce((a,[,x])=>[a[0]+(x.soru||0),a[1]+(x.dk||0)],[0,0]); $("#ttop").innerHTML=D.length?`<b>${D.length} ders</b>: ${say(t[0])} soru, ${sureYaz(t[1])}`:"Kutulara dokun, sayıları yaz."; $("#tkay").innerHTML=`<i>✅</i>${D.length>1?"Hepsini kaydet":"Kaydet"}` }
-function tKaydet(){ const D=tDolu(); if(!D.length) return tost("Önce en az bir derse soru ya da süre yaz."); const cok=D.find(([,x])=>x.dk>1440); if(cok) return tost(tamAd(DERS[cok[0]])+": bir günde 1440 dakikadan (24 saat) fazla olamaz."); const g=taslak.kartlar[0].gun;
+function tToplam(){ const D=tDolu(), t=D.reduce((a,[,x])=>[a[0]+(x.soru||0),a[1]+(x.dk||0)],[0,0]); $("#ttop").innerHTML=D.length?`<b>${D.length} ders</b>: ${say(t[0])} soru, ${sureYaz(t[1])}${D.some(([d])=>DERS[d].s!==taslak.kartlar[0].sinav)?`<br>${taslak.kartlar[0].sinav==="TYT"?"AYT":"TYT"} için yazdıkların da içinde`:""}`:"Kutulara dokun, sayıları yaz."; $("#tkay").innerHTML=`<i>✅</i>${D.length>1?"Hepsini kaydet":"Kaydet"}` }
+function tKaydet(){ const D=tDolu(); if(!D.length) return tost("Önce en az bir derse soru ya da süre yaz."); const cok=D.find(([,x])=>x.dk>1440); if(cok) return tost(tamAd(DERS[cok[0]])+": bir günde 24 saatten fazla olamaz."); const g=taslak.kartlar[0].gun;
   const sira=DERSLER.map(d=>d.id); taslak.kartlar=D.sort((a,b)=>sira.indexOf(a[0])-sira.indexOf(b[0])).map(([id,x])=>({...bosKart(g),ders:id,soru:x.soru||0,dk:x.dk||0})); taslak.deger=null; yarim=null; kaydet() }
 // Deneme girişi. taslak.dd: {dersId:[doğru,yanlış]}. TYT ve AYT ayrı deneme olarak saklanır.
 let yarimD=null;
@@ -800,20 +1182,27 @@ function kaydet(){ taslak.kartlar.forEach(k=>{k.hata=denetle(k);if(k.hata)k.ac=t
   kapa(); ciz(); if(mod!=="duzenle") konfeti(26);
   if(sonK.ders==="kitap"&&mod==="yeni") tost(say(sonK.sayfa)+" sayfa eklendi. Kitap bitti mi?","Bitirdim!",()=>{ const e=V.kayitlar.find(x=>x.id===sonId); if(e){ e.bitti=1; e.deg=Date.now(); yaz(); ciz(); konfeti(); tost("Tebrikler, bir kitap daha bitti!") } });
   else tost(n>1?n+" kayıt eklendi.":"Kaydedildi: "+uzunTarih(gn)) }
-function hizliAnla(){ const m=$("#hizli"); hizliMetin=m.value; const r=cumleyiAnla(m.value,V.ayar.sonSinav); if(!r.kayitlar.length){ tost("Ders ya da sayı bulamadım. Şöyle dene: fizikten 20 soru çözdüm"); return }
+function hizliAnla(){ const m=$("#hizli"); hizliMetin=m.value; const r=cumleyiAnla(m.value,V.ayar.sonSinav,bugun(),GUN); if(!r.kayitlar.length){ tost("Ders ya da sayı bulamadım. Şöyle dene: fizikten 20 soru çözdüm"); return }
   taslak={mod:"hizli",uyari:r.uyari,kartlar:r.kayitlar.map(k=>({...bosKart(k.gun),...k,ac:!k.ders||!(k.dk||k.soru||k.sayfa||k.bitti)}))}; m.blur(); kartlariCiz() }
 
 // ---------- SES: "Söyle ve gönder" ----------
-// Kutu boşsa mikrofonu açar, konuşma bitince onayı kendisi getirir. Kutuda yazı varsa onu gönderir.
+// Kutu boşsa mikrofonu açar. Tarayıcı duraksamada dinlemeyi bitirse de yeniden başlatılır; onay ekranı ancak öğrenci "Bitti"ye dokununca gelir.
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition; let sesVar=!!SR&&!(IOS&&UYGULAMA)&&!ONIZLEME&&!/^(content|data):$/.test(location.protocol), ses=null;
-function dugmeYaz(){ const b=$("#soyle"); if(!b) return; const dolu=!!($("#hizli").value.trim()); b.classList.toggle("dinle",!!ses); b.innerHTML=ses?"<i>👂</i>Dinliyorum, bitince dokun":dolu?"<i>🚀</i>Gönder":"<i>🎤</i>Söyle ve gönder" }
-function soyle(){ const t=$("#hizli"); if(ses){ try{ses.stop()}catch(e){} return } if(t.value.trim()) return hizliAnla(); if(!sesVar){ t.focus(); tost("Klavyendeki mikrofon tuşuna bas ve söyle, sonra Gönder'e dokun."); return }
+function dugmeYaz(){ const b=$("#soyle"); if(!b) return; const dolu=!!($("#hizli").value.trim()); b.classList.toggle("dinle",!!ses); b.innerHTML=ses?"<i>✅</i>Bitti":dolu?"<i>🚀</i>Gönder":"<i>🎤</i>Söyle ve gönder"; const d=$("#sesDurum"); d.hidden=!ses; const m=ses?"👂 Dinliyorum. Duraksayabilirsin, söyleyeceklerin bitince Bitti'ye dokun.":""; if(d.textContent!==m) d.textContent=m; $("#devam").hidden=!(dolu&&!ses&&sesVar&&V.ayar.sesOnay) }
+function soyle(){ const t=$("#hizli"); if(ses) return sesBitir(); if(t.value.trim()) return hizliAnla(); if(!sesVar){ t.focus(); tost("Klavyendeki mikrofon tuşuna bas ve söyle, sonra Gönder'e dokun."); return }
   if(V.ayar.sesOnay) return sesBasla(); ac("Söyle ve gönder",`<div class="kart"><p>Örneğin şöyle de: <b>"Dün fizikten 25 soru çözdüm, yarım saat geometri çalıştım."</b></p><p style="margin-top:10px">Sesini yazıya tarayıcın çevirir (Google ya da Apple), internet gerekir. Kayıtların yine yalnızca bu cihazda kalır. Tarayıcı izin isterse "İzin ver"e dokun.</p></div>`,`<button class="dug mor" data-e="mikOnay"><i>🎤</i>Başla</button>`) }
 function sesKapat(){ sesVar=false; ses=null; dugmeYaz(); $("#hizli")?.focus(); tost("Burada mikrofon açılamadı. Klavyendeki mikrofon tuşuna basıp söyle.") }
-function sesBasla(){ let gelenSes=""; try{ ses=new SR() }catch(e){ return sesKapat() } const bu=ses; ses.lang="tr-TR"; ses.interimResults=true; ses.continuous=false; ses.maxAlternatives=1;
-  ses.onresult=e=>{ let kes="",ara=""; for(const r of e.results) r.isFinal?kes+=r[0].transcript+" ":ara=r[0].transcript; gelenSes=(kes+ara).trim(); const k=$("#hizli"); if(k){ k.value=hizliMetin=gelenSes; boyla(k) } };
-  ses.onerror=e=>{ if(e.error==="not-allowed"||e.error==="service-not-allowed"||e.error==="language-not-supported"||e.error==="audio-capture") sesKapat(); else if(e.error==="network") tost("Sesi yazıya çevirmek için internet gerekiyor. Yazarak da ekleyebilirsin."); else if(e.error==="no-speech") tost("Ses duyamadım, tekrar dene.") };
-  ses.onend=()=>{ if(ses===bu) ses=null; dugmeYaz(); if(gelenSes&&!acik&&sekme==="gun") hizliAnla() }; try{ ses.start(); dugmeYaz() }catch(e){ sesKapat() } }
+const SES_SUS=25000; // bu kadar süre hiç ses gelmezse dinlemeyi bırakır
+const sesMetin=D=>[D.once,D.simdi].filter(Boolean).join(" ");
+function sesKutu(D){ hizliMetin=sesMetin(D); const k=$("#hizli"); if(k){ k.value=hizliMetin; boyla(k) } }
+function sesBirak(m){ const D=ses; if(!D) return; ses=null; clearTimeout(D.z); try{ D.r?.abort() }catch(e){} dugmeYaz(); if(m) tost(m) }
+function sesBitir(){ const D=ses; if(!D||D.bitti) return; D.bitti=true; const son=()=>{ if(ses!==D) return; ses=null; clearTimeout(D.z); try{ D.r?.abort() }catch(e){} dugmeYaz(); if(hizliMetin.trim()&&!acik&&sekme==="gun") hizliAnla(); else if(!hizliMetin.trim()) tost("Ses duyamadım, tekrar dene.") }; D.son=son; clearTimeout(D.z); if(!D.r) return son(); try{ D.r.stop() }catch(e){ return son() } D.z=setTimeout(son,1500) }
+function sesBasla(){ if(ses) return; ses={once:hizliMetin.trim(),simdi:"",duydu:Date.now(),bos:0,bitti:false,r:null}; sesOturum(ses); dugmeYaz() }
+function sesOturum(D){ if(ses!==D) return; let r; try{ r=new SR() }catch(e){ ses=null; return sesKapat() } const bas=Date.now(); let geldi=false; D.r=r; D.simdi=""; r.lang="tr-TR"; r.interimResults=true; r.continuous=!ANDROID&&!IOS; r.maxAlternatives=1;
+  r.onresult=e=>{ if(ses!==D||D.r!==r) return; let kes="",ara=""; for(const x of e.results) x.isFinal?kes+=x[0].transcript+" ":ara+=x[0].transcript; D.simdi=(kes+ara).replace(/\s+/g," ").trim(); D.duydu=Date.now(); D.bos=0; geldi=true; sesKutu(D) };
+  r.onerror=e=>{ if(ses!==D||D.r!==r) return; const var1=!!sesMetin(D); if(["not-allowed","service-not-allowed","language-not-supported","audio-capture"].includes(e.error)){ if(var1) return sesBirak("Mikrofon kapandı. Söylediklerin duruyor."); ses=null; clearTimeout(D.z); return sesKapat() } if(e.error==="network") sesBirak("Sesi yazıya çevirmek için internet gerekiyor. Yazarak da ekleyebilirsin.") };
+  r.onend=()=>{ if(ses!==D||D.r!==r) return; D.r=null; D.once=sesMetin(D); D.simdi=""; if(D.bitti) return D.son?.(); if(acik||sekme!=="gun"||document.hidden) return sesBirak(); if(Date.now()-D.duydu>=SES_SUS) return sesBirak(D.once?"Bir süre ses gelmedi, dinlemeyi bıraktım. Söylediklerin duruyor.":"Ses duyamadım, tekrar dene."); if(!geldi&&Date.now()-bas<400&&++D.bos>5) return sesBirak(D.once?"Mikrofon kapandı. Söylediklerin duruyor.":"Mikrofon açılamadı, tekrar dene."); D.z=setTimeout(()=>sesOturum(D),D.bos?300:60) };
+  try{ r.start() }catch(e){ if(sesMetin(D)) sesBirak("Mikrofon kapandı. Söylediklerin duruyor."); else { ses=null; sesKapat() } } }
 const boyla=t=>{ t.style.height="auto"; t.style.height=Math.min(220,Math.max(82,t.scrollHeight+5))+"px" };
 
 // ---------- DOSYA PAYLAŞMA ----------
@@ -825,12 +1214,15 @@ async function paylas(dosya,baslik){ if(paylasabilir(dosya)) try{ await navigato
 const dosyaAdi=s=>s.replace(/[çğıöşüâîûÇĞİÖŞÜÂÎÛ]/g,c=>({"ç":"c","ğ":"g","ı":"i","ö":"o","ş":"s","ü":"u","â":"a","î":"i","û":"u","Ç":"C","Ğ":"G","İ":"I","Ö":"O","Ş":"S","Ü":"U","Â":"A","Î":"I","Û":"U"}[c])).replace(/[^\w.-]+/g,"-").replace(/-+/g,"-").replace(/^-|-$/g,"");
 function indiAnlat(ad,ne){ ac(ne+" indirildi",`<div class="kart"><p>Bu cihaz ya da tarayıcı dosyayı doğrudan paylaşamadı, o yüzden indirdim:</p><p style="margin:10px 0"><b style="overflow-wrap:anywhere">${esc(ad)}</b></p><ol><li>WhatsApp'ı aç, ${ne==="Yedek"?"kendine yazdığın sohbete":"öğretmeninin sohbetine"} gir.</li><li>${IOS?"Artı (+) işaretine":"Ataç işaretine"} dokun, "Belge"yi seç.</li><li>${IOS?"Dosyalar uygulamasında \"İndirilenler\" klasöründen":"İndirilenler klasöründen"} bu dosyayı seçip gönder.</li></ol></div>`,`<button class="dug mor" data-e="kapat">Tamam</button>`) }
 
+async function pdfVer(f,ad){ if(IOS&&!ONIZLEME){ const s=await paylas(f,ad); if(s==="indi") tost("PDF indirildi: "+f.name); return } const tm=await indir(f); if(tm!==false) tost("PDF indirildi.",paylasabilir(f)?"Paylaş":"",()=>paylas(f,ad)) }
+
 // ---------- RAPOR PDF ----------
-function raporPdf(tur,g,suz="hep"){ const R=hesap(tur,g,suz),t=R.t,p=new Pdf(),M=p.M,en=p.W-2*M, trh=k=>k.split("-").reverse().join("."), turAd={gun:"Günlük",hafta:"Haftalık",ay:"Aylık",yil:"Yıllık",tum:"Genel"}[tur], kap={hep:"",TYT:", yalnızca TYT",AYT:", yalnızca AYT",kitap:", yalnızca kitap okuma",deneme:", denemeler"}[suz];
+function raporPdf(tur,g,suz="hep",ogrNot=""){ const R=hesap(tur,g,suz),t=R.t,p=new Pdf(),M=p.M,en=p.W-2*M, trh=k=>k.split("-").reverse().join("."), turAd={gun:"Günlük",hafta:"Haftalık",ay:"Aylık",yil:"Yıllık",tum:"Genel"}[tur], kap={hep:"",TYT:", yalnızca TYT",AYT:", yalnızca AYT",kitap:", yalnızca kitap okuma",deneme:", denemeler"}[suz];
   p.kutu(0,0,p.W,86,"#2F63F2"); p.yaz(M,40,"YKS Çalışma Raporu",{b:21,kalin:true,renk:"#FFFFFF"}); p.yaz(M,62,turAd+" rapor: "+donemAd(tur,g)+kap,{b:11.5,renk:"#FFFFFF"}); p.y=110;
   const O=V.ogrenci, sat=[["Ad Soyad",O.ad||"-"],["Sınıf",O.sinif||"-"],["Tarih aralığı",trh(R.a)+" - "+trh(R.b)],["Rapor tarihi",trh(bugun())]];
   sat.forEach(([a,b],i)=>{ const x=i%2?M+en*.6:M; p.yaz(x,p.y,a+":",{b:10,kalin:true}); p.yaz(x+(i%2?74:74),p.y,p.sigdir(b,i%2?en*.4-76:en*.6-82,10),{b:10}); if(i%2) p.y+=17 });
-  const bitir=()=>{ const ad=dosyaAdi(["YKS-Rapor",suz==="hep"?"":suz,O.ad,O.sinif,R.a===R.b?R.a:R.a+"_"+R.b].filter(Boolean).join("_"))+".pdf"; return new File([p.cikti("YKS Çalışma Raporu"+(O.ad?" - "+O.ad:"")+", "+donemAd(tur,g))],ad,{type:"application/pdf"}) };
+  const bitir=()=>{ if(ogrNot){ p.yer(110); p.baslik("Öğretmenime notum"); p.kutu(M,p.y,en,1.5,"#EA4B35"); p.y+=6; p.metin(M,en,ogrNot,{b:11,sat:16}) } const ad=dosyaAdi(["YKS-Rapor",suz==="hep"?"":suz,O.ad,O.sinif,R.a===R.b?R.a:R.a+"_"+R.b].filter(Boolean).join("_"))+".pdf"; return new File([p.cikti("YKS Çalışma Raporu"+(O.ad?" - "+O.ad:"")+", "+donemAd(tur,g))],ad,{type:"application/pdf"}) };
+  if(ogrNot){ p.yaz(M,p.y,"Öğrencinin öğretmenine notu var, raporun sonunda.",{b:9.5,kalin:true,renk:"#B93220"}); p.y+=14 }
   p.y-=6; if(suz==="deneme"){ denemePdf(p,R.a,R.b); return bitir() }
   p.baslik("Toplamlar");
   const ort=R.calisilan?Math.round(t.dk/R.calisilan):0;
@@ -858,19 +1250,32 @@ function denemePdf(p,a,b){ const L=denemeAra(a,b), M=p.M, trh=k=>k.split("-").re
 
 
 // ---------- ÖĞRETMENE GÖNDER, BİLGİLER, YEDEK ----------
-let ogr={tur:"hafta",g:bugun()};
+let ogr={tur:"hafta",g:bugun()}, ogrNot="";
 const bilgiAlan=()=>`<div class="alan" style="margin-top:0"><label for="oAd">Adın ve soyadın</label><input class="g" id="oAd" maxlength="80" autocomplete="name" value="${esc(V.ogrenci.ad)}"></div><div class="alan"><label for="oSn">Sınıfın</label><input class="g" id="oSn" maxlength="20" value="${esc(V.ogrenci.sinif)}" placeholder="12-A" autocomplete="off"></div><p class="ipucu">🔒 Bunlar yalnızca bu cihazda saklanır, raporu sen gönderirsen üstünde yazar.</p><p class="hata" id="oHata" hidden>Adını, soyadını ve sınıfını yaz.</p>`;
 function bilgiAl(){ const a=$("#oAd").value.trim().replace(/\s+/g," "),s=$("#oSn").value.trim(); if(!a||!s){ $("#oHata").hidden=false; return false } V.ogrenci.ad=a; sinifYaz(s); yaz(); return true }
 function ogretmenAc(){ if(!V.ogrenci.ad||!V.ogrenci.sinif){ ac("Öğretmene gönder",`<div class="kart"><p style="margin-bottom:12px">Raporunun üstünde yazacak. Bir kez girmen yeter.</p>${bilgiAlan()}</div>`,`<button class="dug mor" data-e="ogrBilgi">Devam et</button>`); return } ogretmenCiz() }
-function ogretmenCiz(){ const R=hesap(ogr.tur,ogr.g),t=R.t,dn=denemeAra(R.a,R.b).length,varM=R.K.length||dn; ac("Öğretmene gönder",`<div class="kart">${sek(ogr.tur,"ogrTur",[["hafta","Haftalık"],["ay","Aylık"]])}${donemSecici(ogr.tur,ogr.g,"ogr")}<table style="margin-top:4px"><tbody>${[["Öğrenci",esc(V.ogrenci.ad)+", "+esc(V.ogrenci.sinif)],["Çözülen soru",say(t.soru)],["Çalışma süresi",sureYaz(t.dk)],["Okunan kitap sayfası",say(t.kSayfa)],["Biten kitap",t.bitti],...(dn?[["Deneme",dn]]:[])].map(x=>`<tr><td>${x[0]}</td><td><b>${x[1]}</b></td></tr>`).join("")}</tbody></table></div><p class="bilgi">${varM?"Paylaş menüsü açılınca WhatsApp'ı, sonra öğretmenini seç.":"Bu dönemde kayıt yok, gönderecek bir şey bulunmuyor."}</p>`,`<button class="dug mercan" data-e="ogrGonder" ${varM?"":"disabled"}><i>📤</i>PDF hazırla ve gönder</button>`) }
+function ogretmenCiz(){ const R=hesap(ogr.tur,ogr.g),t=R.t,dn=denemeAra(R.a,R.b).length,varM=R.K.length||dn; ac("Öğretmene gönder",`<div class="kart">${sek(ogr.tur,"ogrTur",[["hafta","Haftalık"],["ay","Aylık"]])}${donemSecici(ogr.tur,ogr.g,"ogr")}<table style="margin-top:4px"><tbody>${[["Öğrenci",esc(V.ogrenci.ad)+", "+esc(V.ogrenci.sinif)],["Çözülen soru",say(t.soru)],["Çalışma süresi",sureYaz(t.dk)],["Okunan kitap sayfası",say(t.kSayfa)],["Biten kitap",t.bitti],...(dn?[["Deneme",dn]]:[])].map(x=>`<tr><td>${x[0]}</td><td><b>${x[1]}</b></td></tr>`).join("")}</tbody></table></div>${varM?`<div class="kart"><div class="alan" style="margin-top:0"><label for="ogrNot">📝 Öğretmenime not <small>(istersen)</small></label><textarea class="g" id="ogrNot" rows="3" maxlength="1500" style="min-height:96px;resize:none" placeholder="Bu hafta geometride zorlandım, ek test önerir misiniz?">${esc(ogrNot)}</textarea></div><p class="ipucu">PDF'in en altında yazar.</p></div>`:""}<p class="bilgi">${varM?"Paylaş menüsü açılınca WhatsApp'ı, sonra öğretmenini seç.":"Bu dönemde kayıt yok, gönderecek bir şey bulunmuyor."}</p>`,`<button class="dug mercan" data-e="ogrGonder" ${varM?"":"disabled"}><i>📤</i>PDF hazırla ve gönder</button>`) }
 async function yedekAl(){ const v={...V,not:"YKS Çalışma Takip yedeği. Bu dosyayı değiştirme. Programda Ayarlar bölümünden Yedekten yükle ile aç.",yedekTarihi:new Date().toISOString(),surum:SURUM};
   const f=new File([JSON.stringify(v,null,1)],"YKS-Yedek"+(V.ogrenci.ad?"_"+dosyaAdi(V.ogrenci.ad):"")+"_"+bugun()+".txt",{type:"text/plain"}); const s=await paylas(f,"YKS Çalışma Takip yedeği"); if(s==="vazgecti") return;
   V.ayar.sonYedek=Date.now(); yaz(); ciz(); s==="indi"?indiAnlat(f.name,"Yedek"):tost("Yedek alındı.") }
 let gelen=null;
+// ---------- KENDİME NOTLAR ----------
+// Yalnızca öğrencinindir: yedeğe girer, rapora ve öğretmene gönderilen PDF'e girmez.
+let notT={id:null,metin:""};
+const notSira=()=>[...V.notlar].sort((a,b)=>b.ek-a.ek);
+const notBas=x=>uzunTarih(x.gun)+(x.saat?", "+x.saat:"")+(x.sinif?", "+sinifAd(x.sinif):"");
+const notSatir=x=>`<div class="ntsat"><span class="nb">${esc(notBas(x))}</span><p>${esc(x.metin)}</p><div class="nd"><button class="kck" data-e="nDuzenle" data-id="${esc(x.id)}" aria-label="Notu düzelt">✏️</button><button class="kck" data-e="nSil" data-id="${esc(x.id)}" aria-label="Notu sil">🗑️</button></div></div>`;
+function notKutu(){ const L=notSira(), x=L[0]; return `<section class="kutu" id="notkutu"><h2>📝 Kendime not</h2>${x?`<div class="ntsat"><span class="nb">${esc(notBas(x))}</span><p class="kis">${esc(x.metin)}</p></div>`:`<p class="ipucu" style="margin:0 0 12px">Aklında kalsın istediğin her şeyi buraya yaz. Yıllar sonra bile açıp okursun.</p>`}<div class="sat"><button class="dug gunes" data-e="nYaz"><i>✍️</i>Not yaz</button>${x?`<button class="dug beyaz" data-e="notlar"><i>📒</i>Notlarım (${L.length})</button>`:""}</div></section>` }
+function notlarAc(yaz1){ const L=notSira(), c=$("#icerik"), y=acik&&$("#nMetin")&&!yaz1?c.scrollTop:0; let ay=""; ac("Kendime notlarım",`<div class="kart"><div class="alan" style="margin-top:0"><label for="nMetin">${notT.id?"Notunu düzelt":"Yeni not"}</label><textarea class="g" id="nMetin" rows="4" maxlength="3000" style="min-height:118px;resize:none" placeholder="Bu gece trigonometriyi sonunda anladım. Sakın bırakma!">${esc(notT.metin)}</textarea></div><p class="hata" id="nHata" hidden>Önce birkaç kelime yaz.</p><div class="sat" style="margin-top:12px"><button class="dug yesil" data-e="nKaydet"><i>✅</i>${notT.id?"Düzelt":"Notu kaydet"}</button>${notT.id?`<button class="dug beyaz" data-e="nVazgec">Vazgeç</button>`:""}</div><p class="ipucu">🔒 Notların yalnızca sana ait. Öğretmenine giden rapora eklenmez.</p></div>${L.map(x=>{ const a=AYLAR[+x.gun.slice(5,7)-1]+" "+x.gun.slice(0,4), b=a!==ay?`<h3 class="nay">${a}</h3>`:""; ay=a; return b+notSatir(x) }).join("")}`,L.length?`<button class="dug mor" data-e="nPdf"><i>📄</i>Notlarımı PDF yap</button>`:""); c.scrollTop=y; if(yaz1) $("#nMetin").focus() }
+function nKaydet(){ const m=$("#nMetin").value.trim(); if(!m){ $("#nHata").hidden=false; $("#nMetin").focus(); return } const z=new Date(), n=+z, e=V.notlar.find(x=>x.id===notT.id); if(e){ e.metin=m; e.deg=n } else V.notlar.push({id:"n"+n.toString(36)+"-"+Math.random().toString(36).slice(2,8),gun:anahtar(z),saat:iki(z.getHours())+"."+iki(z.getMinutes()),sinif:V.ogrenci.sinif,metin:m,ek:n,deg:n}); notT={id:null,metin:""}; const t=yaz(); ciz(); notlarAc(); if(t) tost(e?"Notun düzeltildi.":"Notun kaydedildi.") }
+function notPdf(){ const p=new Pdf(), M=p.M, en=p.W-2*M, L=notSira().reverse(), trh=k=>k.split("-").reverse().join("."), O=V.ogrenci; p.kutu(0,0,p.W,86,"#7452F5"); p.yaz(M,40,"Kendime Notlarım",{b:21,kalin:true,renk:"#FFFFFF"}); p.yaz(M,62,p.sigdir([O.ad,O.sinif&&sinifAd(O.sinif)].filter(Boolean).join(", ")||"YKS Çalışma Takip",en,11.5),{b:11.5,renk:"#FFFFFF"}); p.y=108;
+  p.yaz(M,p.y,`${L.length} not, ${trh(L[0].gun)} - ${trh(L[L.length-1].gun)}`,{b:10}); p.y+=8;
+  for(const x of L){ p.yer(58); p.y+=14; p.kutu(M,p.y,en,20,"#ECE8FF"); p.yaz(M+8,p.y+13.8,notBas(x),{b:10,kalin:true,renk:"#4B2FC0"}); p.y+=24; p.metin(M+8,en-16,x.metin); p.y+=4 }
+  return new File([p.cikti("Kendime Notlarım"+(O.ad?" - "+O.ad:""))],["YKS-Notlarim",O.ad?dosyaAdi(O.ad):"",bugun()].filter(Boolean).join("_")+".pdf",{type:"application/pdf"}) }
 async function yedekOku(f){ try{ gelen=tasi(JSON.parse((await f.text()).replace(/^\uFEFF/,""))) }catch(e){ ac("Bu dosya açılamadı",`<div class="kart"><p>${e.message==="yeni"?"Bu yedek programın daha yeni bir sürümünde alınmış. Önce programın yeni sürümünü aç.":"Seçtiğin dosya bir YKS Çalışma Takip yedeği değil. Adı \"YKS-Yedek\" ile başlayan dosyayı seç."}</p></div>`,`<button class="dug mor" data-e="kapat">Tamam</button>`); return }
   const G=gelen.kayitlar.map(k=>k.gun).sort(), id=new Set(V.kayitlar.map(k=>k.id)), yeni=gelen.kayitlar.filter(k=>!id.has(k.id)).length;
-  ac("Yedekten yükle",`<div class="kart"><h3>Yedekte ${gelen.kayitlar.length} kayıt${gelen.denemeler.length?` ve ${gelen.denemeler.length} deneme`:""} var</h3>${G.length?`<p>${uzunTarih(G[0])} ile ${uzunTarih(G[G.length-1])} arası</p>`:""}${V.kayitlar.length?`<p style="margin-top:10px">Bu cihazda şu an ${V.kayitlar.length} kayıt var.</p>`:""}</div><button class="dug yesil" style="width:100%" data-e="birlestir">${V.kayitlar.length?"Birleştir":"Geri yükle"}</button><p class="bilgi" style="margin-top:8px">${V.kayitlar.length?`Bu cihazdakiler kalır, yedekteki ${yeni} yeni kayıt eklenir. Aynı kayıt iki kez eklenmez.`:"Yedekteki bütün kayıtlar geri gelir."}</p>${V.kayitlar.length?`<button class="dug beyaz" style="width:100%" data-e="uzerine">Üzerine yaz</button><p class="bilgi" style="margin-top:8px">Bu cihazdaki kayıtlar silinir, yalnızca yedektekiler kalır.</p>`:""}`) }
-function birlestir(){ const M=new Map(V.kayitlar.map(k=>[k.id,k])); let y=0,g=0; for(const k of gelen.kayitlar){ const e=M.get(k.id); if(!e){M.set(k.id,k);y++} else if(k.deg>e.deg){M.set(k.id,k);g++} } V.kayitlar=[...M.values()]; { const N=new Map(V.denemeler.map(k=>[k.id,k])); for(const k of gelen.denemeler){ const e=N.get(k.id); if(!e){N.set(k.id,k);y++} else if(k.deg>e.deg){N.set(k.id,k);g++} } V.denemeler=[...N.values()] } delete V.ayar.ornek; if(!V.ogrenci.ad&&gelen.ogrenci.ad){ V.ogrenci=gelen.ogrenci; V.ayar.sinifYil=gelen.ayar.sinifYil } V.ayar.sonSinav={...gelen.ayar.sonSinav,...V.ayar.sonSinav}; if(gelen.ayar.ilk<V.ayar.ilk) V.ayar.ilk=gelen.ayar.ilk; yaz(); kapa(); ciz(); tost(y||g?`${y} kayıt eklendi${g?`, ${g} kayıt güncellendi`:""}.`:"Yedekteki her şey zaten bu cihazda.") }
+  ac("Yedekten yükle",`<div class="kart"><h3>Yedekte ${gelen.kayitlar.length} kayıt${gelen.denemeler.length?` ve ${gelen.denemeler.length} deneme`:""}${gelen.notlar.length?`${gelen.denemeler.length?",":" ve"} ${gelen.notlar.length} not`:""} var</h3>${G.length?`<p>${uzunTarih(G[0])} ile ${uzunTarih(G[G.length-1])} arası</p>`:""}${V.kayitlar.length?`<p style="margin-top:10px">Bu cihazda şu an ${V.kayitlar.length} kayıt var.</p>`:""}</div><button class="dug yesil" style="width:100%" data-e="birlestir">${V.kayitlar.length?"Birleştir":"Geri yükle"}</button><p class="bilgi" style="margin-top:8px">${V.kayitlar.length?`Bu cihazdakiler kalır, yedekteki ${yeni} yeni kayıt eklenir. Aynı kayıt iki kez eklenmez.`:"Yedekteki bütün kayıtlar geri gelir."}</p>${V.kayitlar.length?`<button class="dug beyaz" style="width:100%" data-e="uzerine">Üzerine yaz</button><p class="bilgi" style="margin-top:8px">Bu cihazdaki kayıtlar silinir, yalnızca yedektekiler kalır.</p>`:""}`) }
+function birlestir(){ const M=new Map(V.kayitlar.map(k=>[k.id,k])); let y=0,g=0; for(const k of gelen.kayitlar){ const e=M.get(k.id); if(!e){M.set(k.id,k);y++} else if(k.deg>e.deg){M.set(k.id,k);g++} } V.kayitlar=[...M.values()]; { const N=new Map(V.denemeler.map(k=>[k.id,k])); for(const k of gelen.denemeler){ const e=N.get(k.id); if(!e){N.set(k.id,k);y++} else if(k.deg>e.deg){N.set(k.id,k);g++} } V.denemeler=[...N.values()] } { const N=new Map(V.notlar.map(k=>[k.id,k])); for(const k of gelen.notlar){ const e=N.get(k.id); if(!e){N.set(k.id,k);y++} else if(k.deg>e.deg){N.set(k.id,k);g++} } V.notlar=[...N.values()] } delete V.ayar.ornek; if(!V.ogrenci.ad&&gelen.ogrenci.ad){ V.ogrenci=gelen.ogrenci; V.ayar.sinifYil=gelen.ayar.sinifYil } V.ayar.sonSinav={...gelen.ayar.sonSinav,...V.ayar.sonSinav}; if(gelen.ayar.ilk<V.ayar.ilk) V.ayar.ilk=gelen.ayar.ilk; yaz(); kapa(); ciz(); tost(y||g?`${y} kayıt eklendi${g?`, ${g} kayıt güncellendi`:""}.`:"Yedekteki her şey zaten bu cihazda.") }
 // Sorun ve görüş bildirme: hiçbir adres ya da numara yok; metin paylaş menüsüyle öğrencinin seçtiği kişiye gider.
 let sonHata="", bildirim={sorun:"",gorus:""}, bTur="sorun";
 addEventListener("error",e=>{ if(e.message) sonHata=(e.message+" ("+(e.lineno||0)+")").slice(0,160) }); addEventListener("unhandledrejection",e=>{ sonHata=String(e.reason?.message||e.reason||"").slice(0,160) });
@@ -882,10 +1287,10 @@ async function bGonder(){ if(!bildirim[bTur].trim()){ $("#bHata").hidden=false; 
   ac("Mesajın hazır",`<div class="kart"><p style="white-space:pre-wrap;overflow-wrap:anywhere" id="bHazir">${esc(m)}</p></div><p class="bilgi">WhatsApp'ta öğretmenini seç ya da mesajı kopyalayıp yapıştır.</p>`,`<a class="dug yesil" style="text-decoration:none" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(m)}"><i>💬</i>WhatsApp'ta aç</a><button class="dug beyaz" data-e="bKopya"><i>📋</i>Kopyala</button>`) }
 async function bKopya(){ try{ await navigator.clipboard.writeText(bildirimMetni()); tost("Kopyalandı. WhatsApp'ta öğretmenine yapıştır.") }catch(e){ try{ getSelection().selectAllChildren($("#bHazir")); tost("Mesaj seçildi. Üstüne uzun basıp Kopyala de.") }catch(_){} } }
 function gizlilik(){ const k=(e,b,t)=>`<div class="kart"><h3>${e} ${b}</h3>${t.map(x=>`<p style="margin-top:6px">${x}</p>`).join("")}</div>`;
-  ac("Gizlilik ve izinler",k("🔒","Kayıtların sende kalır",["Yazdığın her şey (adın, sınıfın, çalışmaların, denemelerin) yalnızca kullandığın cihazda (telefon, tablet ya da bilgisayar), tarayıcının hafızasında durur.","Program hiçbir kaydını bir sunucuya göndermez. Geliştiricisi dahil kimse uzaktan göremez, toplayamaz, başka bir amaçla kullanamaz."])
+  ac("Gizlilik ve izinler",k("🔒","Kayıtların sende kalır",["Yazdığın her şey (adın, sınıfın, çalışmaların, denemelerin, kendine notların) yalnızca kullandığın cihazda (telefon, tablet ya da bilgisayar), tarayıcının hafızasında durur.","Program hiçbir kaydını bir sunucuya göndermez. Geliştiricisi dahil kimse uzaktan göremez, toplayamaz, başka bir amaçla kullanamaz."])
   +k("🙅","Bunlar yok",["Üyelik, şifre, reklam, izleme ve istatistik toplama yok. Rehberine, fotoğraflarına, konumuna, kamerana ya da mesajlarına erişmez, bunlar için izin de istemez."])
   +k("🎤","Mikrofon yalnızca sen istersen",["\"Söyle ve gönder\"e basarsan tarayıcın mikrofon izni sorar. Sesini yazıya tarayıcın (Google ya da Apple) çevirir; program ses kaydetmez, saklamaz.","İzin vermek zorunda değilsin. Yazarak ya da \"Manuel ekle\" ile her şeyi girebilirsin."])
-  +k("📤","Paylaşmaya sen karar verirsin",["Rapor, yedek ya da bildirim, ancak sen gönderirsen cihazından çıkar. Gönderdiğin kişi içindekileri (raporda adını, sınıfını, çalışmalarını) görür.","\"Yedekten yükle\" yalnızca senin seçtiğin dosyayı açar."])
+  +k("📤","Paylaşmaya sen karar verirsin",["Rapor, yedek ya da bildirim, ancak sen gönderirsen cihazından çıkar. Gönderdiğin kişi içindekileri (raporda adını, sınıfını, çalışmalarını) görür.","\"Kendime not\" bölümüne yazdıkların rapora eklenmez. Yedek dosyanda bulunur, bu yüzden yedeğini kendine gönder.","\"Yedekten yükle\" yalnızca senin seçtiğin dosyayı açar."])
   +k("🌐","İnternet ne için?",["Sayfanın kendisi GitHub'dan yüklenir. GitHub, her internet sitesinde olduğu gibi bağlantı bilgisini (IP adresi gibi) görebilir; çalışma kayıtlarını göremez."])
   +k("🗑️","Silmek istersen",["Tarayıcı verilerini ya da uygulamayı sildiğinde kayıtların da silinebilir. Saklamak istiyorsan önce yedek al."]),`<button class="dug mor" data-e="kapat">Anladım</button>`) }
 function hakkinda(){ ac("Hakkında",`<div class="kart"><h3>YKS Çalışma Takip v${SURUM}</h3><p>TYT ve AYT çalışmalarını, çözdüğün soruları ve okuduğun kitapları tuttuğun defterin.</p><p style="margin-top:8px">Developed by <b>Hasan TÜRER</b></p></div>
@@ -901,13 +1306,13 @@ let kurIstem=null; addEventListener("beforeinstallprompt",e=>{ e.preventDefault(
 const kartI=el=>taslak.kartlar[+(el.closest("[data-i]")?.dataset.i||0)];
 const istCiz=oyna=>{ ciz(); if(oyna) $("#rapor").className="oyna" };
 const E={
- sekme:b=>{ const y=sekme!==b.dataset.s; sekme=b.dataset.s; if(sekme==="gun") GUN=bugun(); if(sekme==="ist"&&V.kayitlar.length&&y) ist.g=bugun(); ciz(); scrollTo(0,0) },
- kapat:()=>kapa(), soyle, mikOnay:()=>{ V.ayar.sesOnay=true; yaz(); kapa(); sesBasla() },
+ sekme:b=>{ sesBirak(); const y=sekme!==b.dataset.s; sekme=b.dataset.s; if(sekme==="gun") GUN=bugun(); if(sekme==="ist"&&V.kayitlar.length&&y) ist.g=bugun(); ciz(); scrollTo(0,0) },
+ kapat:()=>kapa(), soyle, sesDevam:()=>sesBasla(), mikOnay:()=>{ V.ayar.sesOnay=true; yaz(); kapa(); sesBasla() },
  gunGit:b=>{ const g=ekle(GUN,+b.dataset.y); if(g<=bugun()){GUN=g;ciz()} }, gunSec:b=>{ GUN=b.dataset.g; ciz() },
  takvim:()=>takvimAc(), takGit:b=>{ const [y,m]=takAy.split("-").map(Number), d=new Date(y,m-1+ +b.dataset.y,1,12); takvimAc(anahtar(d).slice(0,7)) }, takSec:b=>{ GUN=b.dataset.g; kapa(); ciz() },
  yeni:()=>{ taslak=yarim?{mod:"yeni",kartlar:[{...bosKart(yarim.gun),sinav:yarim.sinav}],deger:yarim.deger}:{mod:"yeni",kartlar:[bosKart(GUN)]}; if(yarim) tost("Yarım kalan girişin duruyor.","Temizle",()=>{ yarim=null; if(taslak?.mod==="yeni"){ taslak={mod:"yeni",kartlar:[bosKart(GUN)]}; manuel() } }); manuel() }, mGeri:()=>{ const g=taslak.kartlar[0].gun; dSakla(); taslak={mod:"yeni",kartlar:[bosKart(g)]}; manuel() }, dTur:b=>{ taslak.dtur=b.dataset.v; denemeTablo() }, dKaydet, dGir:()=>{ taslak=null; denemeAc(bugun()) },
  dDuzenle:b=>{ const x=V.denemeler.find(y=>y.id===b.dataset.id); if(x){ taslak={mod:"deneme",id:x.id,kartlar:[bosKart(x.gun)],dtur:x.tur,ad:x.ad,dd:Object.fromEntries(Object.entries(x.ders).map(([d,a])=>[d,[...a]]))}; denemeTablo() } },
- dSil:b=>{ const i=V.denemeler.findIndex(x=>x.id===b.dataset.id); if(i<0) return; const [x]=V.denemeler.splice(i,1); yaz(); ciz(); tost("Deneme silindi.","Geri al",()=>{ V.denemeler.push(x); yaz(); ciz() }) }, dtSec:b=>{ ist.dtur=b.dataset.v; sutunSec=null; istCiz(true) }, tKaydet, tSinav:b=>{ taslak.kartlar[0].sinav=b.dataset.v; tablo() }, gecmis:b=>{ taslak={mod:"yeni",kartlar:[bosKart(b.dataset.g)]}; manuel() },
+ dSil:b=>{ const i=V.denemeler.findIndex(x=>x.id===b.dataset.id); if(i<0) return; const [x]=V.denemeler.splice(i,1); yaz(); ciz(); tost("Deneme silindi.","Geri al",()=>{ V.denemeler.push(x); yaz(); ciz() }) }, dtSec:b=>{ ist.dtur=b.dataset.v; sutunSec=null; istCiz(true) }, tKaydet, gecmis:b=>{ taslak={mod:"yeni",kartlar:[bosKart(b.dataset.g)]}; manuel() },
  mSinav:b=>{ if(b.dataset.v==="DENEME") return denemeAc(taslak.kartlar[0].gun); const k=taslak.kartlar[0]; k.sinav=b.dataset.v; k.ders=k.sinav==="KİTAP"?"kitap":null; k.sayfa=0; manuel() }, mSinavlar:()=>{ const k=taslak.kartlar[0]; k.sinav=k.ders=null; k.hata=""; manuel() },
  duzenle:b=>{ const k=V.kayitlar.find(x=>x.id===b.dataset.id); if(k){ taslak={mod:"duzenle",kartlar:[{...bosKart(k.gun),...k,ayr:!!b.dataset.ayr}]}; kartlariCiz(); if(b.dataset.ayr) $("#icerik details")?.scrollIntoView({block:"start"}) } },
  silK:b=>{ const i=V.kayitlar.findIndex(k=>k.id===b.dataset.id); if(i<0) return; const [k]=V.kayitlar.splice(i,1); yaz(); ciz(); tost("Kayıt silindi.","Geri al",()=>{ V.kayitlar.push(k); yaz(); ciz() }) },
@@ -920,42 +1325,51 @@ const E={
  istBak:b=>{ const d=b.dataset.v==="deneme"; if(d===(ist.suz==="deneme")) return; if(d) ist.onceSuz=ist.suz; E.istSuz({dataset:{v:d?"deneme":ist.onceSuz||"hep"}}) },
  istTur:b=>{ ist={...ist,tur:b.dataset.v,g:bugun()}; sutunSec=null; istCiz(true) }, istSuz:b=>{ const v=b.dataset.v; if(v==="deneme"&&ist.suz!==v){ ist.once=ist.tur; ist.tur="tum"; ist.hazir=true } else if(ist.suz==="deneme"&&v!=="deneme") ist.tur=ist.once||"hafta"; ist.suz=v; sutunSec=null; istCiz(true) }, istOlcu:b=>{ ist.olcu=b.dataset.v; sutunSec=null; istCiz(true) }, istGit:b=>{ ist.g=kaydir(ist.tur,ist.g,+b.dataset.y); if(ist.g>bugun()) ist.g=bugun(); sutunSec=null; istCiz(true) },
  istOlustur:()=>{ ist.hazir=true; istCiz(true); $("#rapor").scrollIntoView({behavior:"smooth",block:"start"}) }, sutun:b=>{ sutunSec=b.dataset.g; ciz() },
- istPdf:async()=>{ { const R=hesap(ist.tur,ist.g,ist.suz), dn=denemeAra(R.a,R.b).length; if(ist.suz==="deneme"?!dn:!(R.K.length||(ist.suz==="hep"&&dn))) return tost("Bu dönemde kayıt yok, başka bir dönem seç.") } const f=raporPdf(ist.tur,ist.g,ist.suz); if(IOS&&!ONIZLEME){ const s=await paylas(f,"YKS çalışma istatistiği"); if(s==="indi") tost("PDF indirildi: "+f.name); return } const tm=await indir(f); if(tm!==false) tost("PDF indirildi.",paylasabilir(f)?"Paylaş":"",()=>paylas(f,"YKS çalışma istatistiği")) },
+ istPdf:async()=>{ { const R=hesap(ist.tur,ist.g,ist.suz), dn=denemeAra(R.a,R.b).length; if(ist.suz==="deneme"?!dn:!(R.K.length||(ist.suz==="hep"&&dn))) return tost("Bu dönemde kayıt yok, başka bir dönem seç.") } await pdfVer(raporPdf(ist.tur,ist.g,ist.suz),"YKS çalışma istatistiği") },
+ nYaz:()=>{ if(notT.id) notT={id:null,metin:""}; notlarAc(true) }, notlar:()=>{ if(notT.id) notT={id:null,metin:""}; notlarAc() }, nKaydet, nVazgec:()=>{ notT={id:null,metin:""}; notlarAc() }, nDuzenle:b=>{ const x=V.notlar.find(y=>y.id===b.dataset.id); if(x){ notT={id:x.id,metin:x.metin}; notlarAc(true) } }, nPdf:()=>pdfVer(notPdf(),"Kendime notlarım"),
+ nSil:b=>{ const i=V.notlar.findIndex(x=>x.id===b.dataset.id); if(i<0) return; const [x]=V.notlar.splice(i,1); if(notT.id===x.id) notT={id:null,metin:""}; yaz(); ciz(); notlarAc(); tost("Not silindi.","Geri al",()=>{ V.notlar.push(x); yaz(); ciz(); if(acik&&$("#nMetin")) notlarAc() }) },
  ogretmen:()=>{ if(sekme==="ist"&&(ist.tur==="hafta"||ist.tur==="ay")) ogr={tur:ist.tur,g:ist.g}; ogretmenAc() }, ogrBilgi:()=>{ if(bilgiAl()){ ciz(); ogretmenCiz() } }, ogrTur:b=>{ ogr={tur:b.dataset.v,g:bugun()}; ogretmenCiz() }, ogrGit:b=>{ ogr.g=kaydir(ogr.tur,ogr.g,+b.dataset.y); if(ogr.g>bugun()) ogr.g=bugun(); ogretmenCiz() },
- ogrGonder:async()=>{ const f=raporPdf(ogr.tur,ogr.g), s=await paylas(f,"YKS çalışma raporu"); if(s==="indi") indiAnlat(f.name,"Rapor"); else if(s==="paylasildi"){ kapa(); tost("Rapor paylaşıldı.") } },
+ ogrGonder:async()=>{ const f=raporPdf(ogr.tur,ogr.g,"hep",ogrNot.trim()), s=await paylas(f,"YKS çalışma raporu"); if(s==="vazgecti") return; ogrNot=""; if(s==="indi") indiAnlat(f.name,"Rapor"); else if(s==="paylasildi"){ kapa(); tost("Rapor paylaşıldı.") } },
  bilgi:()=>ac("Adım ve sınıfım",`<div class="kart">${bilgiAlan()}</div>`,`<button class="dug yesil" data-e="bilgiKaydet"><i>✅</i>Kaydet</button>`), bilgiKaydet:()=>{ if(bilgiAl()){ kapa(); ciz(); tost(duzey()>=9&&duzey()<12?"Kaydedildi. Sınav sayacı 12. sınıfta açılır.":"Kaydedildi.") } },
  yedekAl, birlestir, uzerine:()=>{ const eski=V; V={...gelen,ayar:{...gelen.ayar,sonYedek:V.ayar.sonYedek}}; delete V.ayar.ornek; yaz(); kapa(); ciz(); tost(`${V.kayitlar.length} kayıt yüklendi.`,"Geri al",()=>{ V=eski; yaz(); ciz() }) },
  hakkinda, gizlilik, sorun:()=>bildir("sorun"), gorus:()=>bildir("gorus"), bGonder, bKopya, kur:async()=>{ const k=kurIstem; kurIstem=null; try{ await k.prompt() }catch(e){} ciz() }
 };
 // Yazı kutusu odağını dokunuş bitmeden kaybederse alt menü geri gelip dokunuşu yutabiliyor; "Söyle ve gönder"de buna izin verme.
-document.addEventListener("mousedown",e=>{ if(e.target.closest("#soyle")) e.preventDefault() });
+document.addEventListener("mousedown",e=>{ if(e.target.closest("#soyle,#devam")) e.preventDefault() });
 document.addEventListener("click",e=>{ if(e.target.id==="perde") return kapa(); const t=e.target.closest("[data-tarih]"); if(t){ try{t.showPicker?.()}catch(_){} return } const b=e.target.closest("[data-e]"); if(b&&!b.disabled) E[b.dataset.e]?.(b) });
-document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&acik) kapa(); if(e.target.dataset?.t&&e.key==="Enter"){ e.preventDefault(); const L=$$("[data-t]").filter(x=>x.tagName==="INPUT"), n=L[L.indexOf(e.target)+1]; n?n.focus():e.target.blur() } if(e.target.id==="hizli"&&e.key==="Enter"&&!e.shiftKey&&!e.isComposing){ e.preventDefault(); if(e.target.value.trim()) hizliAnla() } });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&acik) kapa(); if(e.target.dataset?.t&&e.key==="Enter"){ e.preventDefault(); const L=$$("[data-t]").filter(x=>x.tagName==="INPUT"), n=L[L.indexOf(e.target)+1]; n?n.focus():e.target.blur() } if(e.target.id==="hizli"&&e.key==="Enter"&&!e.shiftKey&&!e.isComposing){ e.preventDefault(); if(e.target.value.trim()){ sesBirak(); hizliAnla() } } });
 document.addEventListener("toggle",e=>{ if(taslak&&e.target.matches?.(".kart details")) kartI(e.target).ayr=e.target.open },true);
-document.addEventListener("input",e=>{ const t=e.target; if(t.id==="hizli"){ hizliMetin=t.value; boyla(t); dugmeYaz(); return } if(t.id==="bMetin"){ bildirim[bTur]=t.value; if(t.value.trim()) $("#bHata").hidden=true; return }
+document.addEventListener("input",e=>{ const t=e.target; if(t.id==="hizli"){ hizliMetin=t.value; if(ses) sesBirak(); boyla(t); dugmeYaz(); return } if(t.id==="ogrNot"){ ogrNot=t.value; return } if(t.id==="nMetin"){ notT.metin=t.value; if(t.value.trim()) $("#nHata").hidden=true; return } if(t.id==="bMetin"){ bildirim[bTur]=t.value; if(t.value.trim()) $("#bHata").hidden=true; return }
   if(t.id==="dAd"&&taslak){ taslak.ad=t.value; return }
   if(t.dataset.n&&taslak?.dd){ const v=t.value.replace(/\D/g,""); if(v!==t.value) t.value=v; (taslak.dd[t.dataset.n]??=[0,0])[+t.dataset.y]=+v||0; dToplam(); return }
-  if(t.dataset.d&&taslak?.deger){ const v=t.value.replace(/\D/g,""); if(v!==t.value) t.value=v; const x=taslak.deger[t.dataset.d]??={}; x[t.dataset.t]=+v||0; const st=t.closest(".tsat"); st.classList.toggle("dolu",!!(x.soru||x.dk)); $("small",st).textContent=x.dk>=60?sureYaz(x.dk):""; tToplam(); return }
+  if(t.dataset.d&&taslak?.deger){ const v=t.value.replace(/\D/g,""); if(v!==t.value) t.value=v; const x=taslak.deger[t.dataset.d]??={}; x[t.dataset.t]=+v||0; x.dk=(x.sa||0)*60+(x.dak||0); t.closest(".tsat").classList.toggle("dolu",!!(x.soru||x.dk)); tToplam(); return }
   const f=t.dataset.f; if(!f||!taslak||t.tagName==="SELECT") return; const k=kartI(t);
   if(f==="konuYaz"){ k.konu=t.value; k.kendi=true; return } const s=t.value.replace(/\D/g,""); if(s!==t.value) t.value=s; if(f==="sa"||f==="dak"){ const c=t.closest(".kart"); k.dk=(+$("[data-f=sa]",c).value||0)*60+(+$("[data-f=dak]",c).value||0) } else k[f]=+s||0 });
-document.addEventListener("change",e=>{ const t=e.target; if(t.id==="yedekDosya"){ const f=t.files[0]; t.value=""; if(f) yedekOku(f); return }
+// 60 ve üstü dakika yazılınca saate çevrilir (98 dk -> 1 saat 38 dakika).
+function sureDuzelt(t){ const kap=t.closest(".tsat,.kart"), S=$("[data-t=sa],[data-f=sa]",kap), D=$("[data-t=dak],[data-f=dak]",kap), m=+D.value||0; if(m<60) return; const top=(+S.value||0)*60+m, sa=Math.floor(top/60), dk=top%60; if(sa>99) return; S.value=sa; D.value=dk||""; if(t.dataset.d&&taslak?.deger){ const x=taslak.deger[t.dataset.d]; x.sa=sa; x.dak=dk; x.dk=top; tToplam() } }
+document.addEventListener("change",e=>{ const t=e.target; if(t.dataset.t==="dak"||t.dataset.f==="dak") return sureDuzelt(t); if(t.id==="yedekDosya"){ const f=t.files[0]; t.value=""; if(f) yedekOku(f); return }
   if(t.dataset.tarih){ if(!t.value) return; if(t.value>bugun()){ tost("Gelecek bir güne kayıt girilemez."); t.value=bugun() } kartI(t).gun=t.value; kartlariCiz(true); return }
   if(t.tagName==="SELECT"&&taslak){ const k=kartI(t); if(t.dataset.f==="ders"){ k.ders=t.value||null; if(k.ders&&k.konu&&!DERS[k.ders].konu.some(g=>g[1].includes(k.konu))) k.konu=""; k.kendi=false; k.hata=""; kartlariCiz(true) } else { k.kendi=t.value==="@"; k.konu=k.kendi?"":t.value; k.ayr=true; kartlariCiz(true); if(k.kendi) $("[data-f=konuYaz]")?.focus() } } });
 let bx=null,by; document.addEventListener("touchstart",e=>{ const d=e.target.closest("#defter,.hafta"); bx=d&&!acik?e.touches[0].clientX:null; by=e.touches[0].clientY },{passive:true});
 document.addEventListener("touchend",e=>{ if(bx===null) return; const x=e.changedTouches[0].clientX-bx,y=e.changedTouches[0].clientY-by; bx=null; if(Math.abs(x)>60&&Math.abs(x)>2*Math.abs(y)){ const g=ekle(GUN,x<0?1:-1); if(g<=bugun()){GUN=g;ciz()} } },{passive:true});
-document.addEventListener("visibilitychange",()=>{ if(!document.hidden&&!acik){ if(sonBugun!==bugun()){ if(GUN===sonBugun) GUN=bugun(); sonBugun=bugun() } if(document.activeElement?.id!=="hizli") ciz() } });
+document.addEventListener("visibilitychange",()=>{ if(document.hidden) sesBirak(); if(!document.hidden&&!acik){ if(sonBugun!==bugun()){ if(GUN===sonBugun) GUN=bugun(); sonBugun=bugun() } if(document.activeElement?.id!=="hizli") ciz() } });
 
 // ---------- MOTİVASYON ----------
-const SOZ=["Başaracaksın!","Bugün de bir adım attın.","Azim her şeyi yener.","Az ama her gün.","Bir soru daha, bir adım daha.","Dünkü senden bir adım öndesin.","Yavaş git, ama durma.","Emek asla boşa gitmez.","Zorlandığın yer, büyüdüğün yer.","Hedefin seni bekliyor.","Bugün ektiğini yarın toplarsın.","Yorulursan dinlen, vazgeçme.","Damlaya damlaya göl olur.","Yapamadığın soru, öğreneceğin sorudur.","Kendine güven, yolun açık.","Her yanlış bir şey öğretir.","Sakin ol, sırayla ilerle.","İstikrar yetenekten güçlüdür."];
-let si=Math.floor(Math.random()*SOZ.length); const sozEl=$("#soz"); sozEl.textContent=SOZ[si]; setInterval(()=>{ if(document.hidden) return; sozEl.style.color="transparent"; setTimeout(()=>{ si=(si+1)%SOZ.length; sozEl.textContent=SOZ[si]; sozEl.style.color="" },500) },9000);
+// Sözler karışık sırayla gelir; hepsi bitmeden aynısı dönmez. Kaldığı yer ayrı bir anahtarda durur, kayıtlara karışmaz.
+let sozD={t:0,i:0}; try{ const x=JSON.parse(localStorage.getItem(ANAHTAR+"-soz")); if(x?.t>0&&x.i>=0) sozD={t:Math.floor(x.t),i:Math.floor(x.i)} }catch(e){} let sozS=null;
+const sozKar=t=>{ const L=SOZ.map((_,i)=>i); let a=t>>>0; const z=()=>{ a=(a+0x6D2B79F5)>>>0; let q=Math.imul(a^a>>>15,1|a); q=q+Math.imul(q^q>>>7,61|q)^q; return ((q^q>>>14)>>>0)/4294967296 }; for(let i=L.length-1;i>0;i--){ const j=Math.floor(z()*(i+1)); [L[i],L[j]]=[L[j],L[i]] } return L };
+function sozSira(){ if(!sozD.t||sozD.i>=SOZ.length){ const son=sozS?.[SOZ.length-1]; do{ sozD={t:1+Math.floor(Math.random()*2e9),i:0}; sozS=sozKar(sozD.t) }while(sozS[0]===son) } sozS??=sozKar(sozD.t); const m=SOZ[sozS[sozD.i++]]; if(depoVar) try{ localStorage.setItem(ANAHTAR+"-soz",JSON.stringify(sozD)) }catch(e){} return m }
+const sozEl=$("#soz"); sozEl.textContent=sozSira(); setInterval(()=>{ if(document.hidden) return; sozEl.style.color="transparent"; setTimeout(()=>{ sozEl.textContent=sozSira(); sozEl.style.color="" },500) },20000);
 
 // ---------- AÇILIŞ ----------
 // Önizlemede program örnek kayıtlarla dolu açılır; tek dokunuşla boşaltılır.
 function ornekVeri(){ const B=bugun(), L=["tyt-tur","tyt-mat","ayt-mat","tyt-geo","ayt-fiz","ayt-kim","tyt-din","ayt-biy","tyt-tar","tyt-cog"]; V=bosVeri(); V.ayar.ornek=true; V.ayar.ilk=ekle(B,-74); let z=1; const e=(g,d,o)=>V.kayitlar.push({id:"ornek-"+z,gun:g,ders:d,dk:0,konu:"",soru:0,dogru:0,yanlis:0,sayfa:0,bitti:0,ek:Date.now()-1e6+z++,deg:1,...o});
   for(let i=74;i>=0;i--){ if(i>8&&i%6===3) continue; const g=ekle(B,-i); for(let j=0;j<(i?2+i%2:2);j++){ const d=L[(i+j*3+(i>>2))%10], q=15+(i*7+j*13)%36, y=2+(i+j)%6; e(g,d,{soru:q,dogru:q-y,yanlis:y,dk:25+5*((i*3+j*7)%15),sayfa:j?0:(i%4)*3,konu:DERS[d].konu[0][1][(i+j)%5]}) } if(i%2===0) e(g,"kitap",{sayfa:15+(i*5)%25,bitti:i===30||i===4?1:0}) } }
 function ornekDeneme(){ const B=bugun(); [["TYT",60,0],["TYT",44,1],["AYT",37,0],["TYT",29,2],["AYT",16,1],["TYT",9,3]].forEach(([t,g,s],i)=>{ const o=t==="TYT"?{"tyt-tur":[24+s*2,9-s],"tyt-mat":[13+s*3,6],"tyt-geo":[3+s,3],"tyt-fiz":[2+s,2],"tyt-kim":[3+(s>1),2],"tyt-biy":[3,2],"tyt-tar":[3,1],"tyt-cog":[2+(s>0),2],"tyt-fel":[3,1],"tyt-din":[4+(s>2),0]}:{"ayt-mat":[12+s*4,5],"ayt-geo":[4+s,3],"ayt-fiz":[6+s*2,4],"ayt-kim":[7,3-s],"ayt-biy":[8+s,3]}; V.denemeler.push({id:"ornek-d"+i,gun:ekle(B,-g),tur:t,ad:t+" denemesi "+(s+1),ders:o,ek:i+1,deg:1}) }) }
+function ornekNot(){ V.notlar=[[41,"23.40","Bu gece trigonometriyi sonunda anladım. Birim çemberi çizince hepsi yerine oturdu. Sakın bırakma!"],[3,"21.15","Paragrafta önce soru kökünü oku. Cumartesi denemesinden önce yanlış defterine bak."]].map(([g,s,m],i)=>({id:"ornek-n"+i,gun:ekle(bugun(),-g),saat:s,sinif:"12-A",metin:m,ek:i+1,deg:1})) }
 if(ONIZLEME&&V.ayar.ornek&&!V.denemeler.length){ ornekDeneme(); yaz() }
-if(ONIZLEME&&(!depoVar||!localStorage.getItem(ANAHTAR))){ ornekVeri(); ornekDeneme(); yaz() }
+if(ONIZLEME&&V.ayar.ornek&&!V.notlar.length){ ornekNot(); yaz() }
+if(ONIZLEME&&(!depoVar||!localStorage.getItem(ANAHTAR))){ ornekVeri(); ornekDeneme(); ornekNot(); yaz() }
 if(depoVar&&!localStorage.getItem(ANAHTAR)) yaz();
 if(ONIZLEME&&V.ayar.ornek) ist.hazir=true;
 ciz();
